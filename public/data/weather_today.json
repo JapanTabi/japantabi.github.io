@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-11-29 06:40:56",
+  "updated_at": "2026-11-30 06:43:20",
   "source": "Japan Meteorological Agency (JMA) 官方開放數據",
   "cities": [
     {
       "key": "tokyo",
       "name": "東京",
       "name_en": "Tokyo",
-      "weather": "くもり 昼前 から 晴れ 所により 昼前 まで 雨 で 雷を伴う",
-      "icon": "🌧️",
-      "pop": "20%",
+      "weather": "晴れ",
+      "icon": "☀️",
+      "pop": "0%",
       "temp_min": "15°C",
       "temp_max": "15°C"
     },
@@ -16,41 +16,41 @@
       "key": "osaka",
       "name": "大阪",
       "name_en": "Osaka",
-      "weather": "くもり 昼過ぎ から 時々 晴れ 所により 昼前 まで 雨 で 雷を伴う",
-      "icon": "🌧️",
-      "pop": "20%",
-      "temp_min": "14°C",
-      "temp_max": "14°C"
+      "weather": "晴れ",
+      "icon": "☀️",
+      "pop": "0%",
+      "temp_min": "16°C",
+      "temp_max": "16°C"
     },
     {
       "key": "kyoto",
       "name": "京都",
       "name_en": "Kyoto",
-      "weather": "くもり 朝 から 昼前 雨 所により 夕方 まで 雷 を伴う",
-      "icon": "🌧️",
-      "pop": "60%",
-      "temp_min": "11°C",
-      "temp_max": "11°C"
+      "weather": "晴れ 所により 昼前 まで 霧",
+      "icon": "☀️",
+      "pop": "0%",
+      "temp_min": "15°C",
+      "temp_max": "15°C"
     },
     {
       "key": "sapporo",
       "name": "札幌",
       "name_en": "Sapporo",
-      "weather": "くもり 昼前 から 昼過ぎ 雪 で ふぶく 所により 夕方 まで 雷 を伴う",
-      "icon": "❄️",
-      "pop": "40%",
-      "temp_min": "0°C",
-      "temp_max": "5°C"
+      "weather": "くもり 夕方 から 雨 所により 昼過ぎ から 雷 を伴う",
+      "icon": "🌧️",
+      "pop": "10%",
+      "temp_min": "8°C",
+      "temp_max": "8°C"
     },
     {
       "key": "fukuoka",
       "name": "福岡",
       "name_en": "Fukuoka",
-      "weather": "くもり 昼前 から 晴れ 所により 明け方 雨",
-      "icon": "🌧️",
-      "pop": "10%",
-      "temp_min": "13°C",
-      "temp_max": "13°C"
+      "weather": "晴れ",
+      "icon": "☀️",
+      "pop": "0%",
+      "temp_min": "17°C",
+      "temp_max": "17°C"
     },
     {
       "key": "okinawa",
@@ -58,9 +58,9 @@
       "name_en": "Okinawa",
       "weather": "晴れ 時々 くもり",
       "icon": "☀️",
-      "pop": "10%",
-      "temp_min": "20°C",
-      "temp_max": "20°C"
+      "pop": "0%",
+      "temp_min": "24°C",
+      "temp_max": "24°C"
     }
   ]
 }
