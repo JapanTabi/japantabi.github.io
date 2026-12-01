@@ -1,72 +1,72 @@
 {
-  "updated_at": "2026-12-01 06:53:29",
+  "updated_at": "2026-12-02 07:39:20",
   "snow_king": {
-    "name": "喜樂樂",
-    "stat": "24h 新雪 +4cm"
+    "name": "二世谷聯合",
+    "stat": "24h 新雪 +3cm"
   },
   "depth_king": {
-    "name": "志賀高原",
-    "stat": "預估積雪 10cm"
+    "name": "星野TOMAMU",
+    "stat": "預估積雪 5cm"
   },
   "sunny_pick": {
     "name": "白馬八方尾根",
-    "stat": "晴天率 91%"
+    "stat": "晴天率 92%"
   },
   "resorts": {
     "二世谷聯合": {
-      "snowfall_cm": 2,
-      "depth_cm": 4,
-      "sunny_pct": 39
-    },
-    "留壽都": {
       "snowfall_cm": 3,
       "depth_cm": 3,
-      "sunny_pct": 39
+      "sunny_pct": 63
+    },
+    "留壽都": {
+      "snowfall_cm": 2,
+      "depth_cm": 2,
+      "sunny_pct": 66
     },
     "喜樂樂": {
-      "snowfall_cm": 4,
-      "depth_cm": 4,
-      "sunny_pct": 12
+      "snowfall_cm": 1,
+      "depth_cm": 3,
+      "sunny_pct": 40
     },
     "富良野": {
-      "snowfall_cm": 1,
+      "snowfall_cm": 0,
       "depth_cm": 1,
-      "sunny_pct": 0
+      "sunny_pct": 37
     },
     "星野TOMAMU": {
-      "snowfall_cm": 3,
-      "depth_cm": 4,
-      "sunny_pct": 10
+      "snowfall_cm": 2,
+      "depth_cm": 5,
+      "sunny_pct": 27
     },
     "白馬八方尾根": {
       "snowfall_cm": 0,
-      "depth_cm": 1,
-      "sunny_pct": 91
+      "depth_cm": 0,
+      "sunny_pct": 92
     },
     "野澤溫泉": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 90
+      "sunny_pct": 92
     },
     "志賀高原": {
       "snowfall_cm": 0,
-      "depth_cm": 10,
-      "sunny_pct": 91
+      "depth_cm": 5,
+      "sunny_pct": 92
     },
     "苗場滑雪場": {
       "snowfall_cm": 0,
-      "depth_cm": 8,
-      "sunny_pct": 91
+      "depth_cm": 1,
+      "sunny_pct": 92
     },
     "GALA湯澤": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 91
+      "sunny_pct": 90
     },
     "藏王溫泉": {
       "snowfall_cm": 0,
-      "depth_cm": 2,
-      "sunny_pct": 69
+      "depth_cm": 0,
+      "sunny_pct": 90
     },
     "富士天神山": {
       "snowfall_cm": 0,
