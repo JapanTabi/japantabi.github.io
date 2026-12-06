@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-06 06:44:13",
+  "updated_at": "2026-12-07 06:43:43",
   "source": "Japan Meteorological Agency (JMA) 官方開放數據",
   "cities": [
     {
       "key": "tokyo",
       "name": "東京",
       "name_en": "Tokyo",
-      "weather": "くもり 朝 から 昼前 雨",
+      "weather": "くもり 時々 雨",
       "icon": "🌧️",
-      "pop": "60%",
-      "temp_min": "17°C",
-      "temp_max": "17°C"
+      "pop": "50%",
+      "temp_min": "14°C",
+      "temp_max": "14°C"
     },
     {
       "key": "osaka",
       "name": "大阪",
       "name_en": "Osaka",
-      "weather": "雨 時々 くもり 所により 雷 を伴う",
+      "weather": "くもり 夜 雨 所により 雷 を伴う",
       "icon": "🌧️",
-      "pop": "80%",
+      "pop": "30%",
       "temp_min": "21°C",
       "temp_max": "21°C"
     },
@@ -26,37 +26,37 @@
       "key": "kyoto",
       "name": "京都",
       "name_en": "Kyoto",
-      "weather": "雨 昼過ぎ から 時々 くもり 所により 夕方 まで 雷 を伴う",
+      "weather": "くもり 夜 雨 所により 雷 を伴う",
       "icon": "🌧️",
-      "pop": "80%",
-      "temp_min": "20°C",
-      "temp_max": "20°C"
+      "pop": "30%",
+      "temp_min": "19°C",
+      "temp_max": "19°C"
     },
     {
       "key": "sapporo",
       "name": "札幌",
       "name_en": "Sapporo",
-      "weather": "くもり 昼過ぎ から 時々 晴れ 石狩南部 では 昼前 まで 霧",
-      "icon": "☀️",
+      "weather": "くもり 夜遅く 雪",
+      "icon": "❄️",
       "pop": "10%",
-      "temp_min": "4°C",
-      "temp_max": "4°C"
+      "temp_min": "1°C",
+      "temp_max": "2°C"
     },
     {
       "key": "fukuoka",
       "name": "福岡",
       "name_en": "Fukuoka",
-      "weather": "雨 所により 夜のはじめ頃 まで 雷を伴い 激しく 降る",
+      "weather": "くもり 昼過ぎ から 雨 所により 夕方 から 夜のはじめ頃 雷を伴い 激しく 降る",
       "icon": "🌧️",
-      "pop": "90%",
-      "temp_min": "22°C",
-      "temp_max": "24°C"
+      "pop": "40%",
+      "temp_min": "21°C",
+      "temp_max": "21°C"
     },
     {
       "key": "okinawa",
       "name": "沖繩",
       "name_en": "Okinawa",
-      "weather": "晴れ 時々 くもり",
+      "weather": "晴れ 昼過ぎ まで 時々 くもり",
       "icon": "☀️",
       "pop": "10%",
       "temp_min": "28°C",
