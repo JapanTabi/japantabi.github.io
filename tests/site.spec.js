@@ -3,7 +3,6 @@ import { readFileSync, readdirSync } from 'node:fs';
 
 const uiMessages = JSON.parse(readFileSync('public/data/ui_translations.json', 'utf8'));
 const showcaseMessages = JSON.parse(readFileSync('public/data/home_showcase_translations.json', 'utf8'));
-const hotSpringSource = JSON.parse(readFileSync('public/data/hot_springs.json', 'utf8'));
 const spotMessages = JSON.parse(readFileSync('public/data/spot_translations.json', 'utf8'));
 const spotSources = JSON.parse(readFileSync('public/data/spots.json', 'utf8'));
 
@@ -152,28 +151,22 @@ for (const example of sharedUiCases) {
     await expect(page.locator('.hero-slogan-zh')).toHaveText(uiMessages[example.language]['home.hero']);
     await expect(page.locator('#subContextPillsContainer [data-id="sakura_bloom"]')).toHaveText(uiMessages[example.language]['home.season.sakura']);
     await expect(page.locator('#featureFilterBar [data-i18n="home.feature.sakura.night"]')).toHaveText(uiMessages[example.language]['home.feature.sakura.night']);
-    await expect(page.locator('#hotSpringCardsScroller [data-showcase-id]')).toHaveCount(10);
     await expect(page.locator('#festivalCardsScroller [data-showcase-id]')).toHaveCount(6);
-    for (const [group, selector] of [['hot_springs', '#hotSpringCardsScroller'], ['festivals', '#festivalCardsScroller']]) {
-      const cards = await page.locator(selector + ' [data-showcase-id]').evaluateAll(elements => elements.map(card => {
-        const value = field => card.querySelector(`[data-field="${field}"]`)?.textContent;
-        return { id: card.dataset.showcaseId, state: card.dataset.translationState, name: value('name'),
-          highlights: value('highlights'), detail: value('detail'), meta: value('meta'), shots: value('shots'), transit: value('transit'),
-          badge: card.querySelector('.showcase-badge').textContent };
-      }));
-      for (const card of cards) {
-        const expected = showcaseMessages[example.language][group][card.id];
-        expect(card.state).toBe('translated');
-        expect(card.name).toBe(expected.name);
-        expect(card.highlights).toBe(expected.highlights);
-        expect(card.detail).toBe(group === 'hot_springs' ? expected.day_trip : expected.reserved_seats);
-        if (group === 'hot_springs') expect(card.meta).toBe(expected.spring_quality);
-        else {
-          expect(card.badge).toBe(expected.badge + ' ｜ ' + expected.date_display);
-          expect(card.shots).toBe(expected.shots);
-          expect(card.transit).toBe('🚇 ' + expected.transit);
-        }
-      }
+    const cards = await page.locator('#festivalCardsScroller [data-showcase-id]').evaluateAll(elements => elements.map(card => {
+      const value = field => card.querySelector(`[data-field="${field}"]`)?.textContent;
+      return { id: card.dataset.showcaseId, state: card.dataset.translationState, name: value('name'),
+        highlights: value('highlights'), detail: value('detail'), shots: value('shots'), transit: value('transit'),
+        badge: card.querySelector('.showcase-badge').textContent };
+    }));
+    for (const card of cards) {
+      const expected = showcaseMessages[example.language].festivals[card.id];
+      expect(card.state).toBe('translated');
+      expect(card.name).toBe(expected.name);
+      expect(card.highlights).toBe(expected.highlights);
+      expect(card.detail).toBe(expected.reserved_seats);
+      expect(card.badge).toBe(expected.badge + ' ｜ ' + expected.date_display);
+      expect(card.shots).toBe(expected.shots);
+      expect(card.transit).toBe('🚇 ' + expected.transit);
     }
     const header = await page.locator('.header-right').boundingBox();
     expect(header.x + header.width).toBeLessThanOrEqual(390);
@@ -315,71 +308,61 @@ test('home data loading cannot overwrite a language chosen before dictionaries a
 
 test('showcase translations reuse source requests, links and scroll positions', async ({ page }) => {
   const counts = {};
-  for (const file of ['hot_springs.json', 'festivals.json', 'home_showcase_translations.json']) {
+  for (const file of ['festivals.json', 'home_showcase_translations.json']) {
     counts[file] = 0;
     await page.route(`**/data/${file}`, route => { counts[file]++; return route.continue(); });
   }
   await page.goto('./?lang=en');
-  const spring = page.locator('#hotSpringCardsScroller [data-showcase-id="kusatsu"]');
-  const festival = page.locator('#festivalCardsScroller [data-showcase-id="gion_festival"]');
-  await expect(spring.locator('h3')).toHaveText('Kusatsu Onsen');
+  const scroller = page.locator('#festivalCardsScroller');
+  const festival = scroller.locator('[data-showcase-id="gion_festival"]');
   await expect(festival.locator('[data-field="meta"]')).toHaveText('Program: Traditional festival; no fireworks');
-  const source = hotSpringSource.find(row => row.id === 'kusatsu');
-  const href = 'https://tw.trip.com/?Allianceid=9507030&SID=325761227&trip_sub1=' + encodeURIComponent(source.booking_keyword);
-  await expect(spring.locator('a')).toHaveAttribute('href', href);
-  const scroll = await page.locator('#hotSpringCardsScroller').evaluate(el => { el.scrollLeft = 500; return el.scrollLeft; });
+  const href = 'https://www.kyokanko.or.jp/gion/';
+  await expect(festival.locator('a')).toHaveAttribute('href', href);
+  const scroll = await scroller.evaluate(el => { el.scrollLeft = 500; return el.scrollLeft; });
   await page.evaluate(() => TabiLang.set('es'));
-  await expect(spring.locator('[data-field="meta"]')).toHaveText(showcaseMessages.es.hot_springs.kusatsu.spring_quality);
-  await expect(spring.locator('a')).toContainText('con cena y desayuno');
-  await expect(spring.locator('a')).toHaveAttribute('href', href);
-  expect(await page.locator('#hotSpringCardsScroller').evaluate(el => el.scrollLeft)).toBe(scroll);
-  await expect(spring.locator('.showcase-original')).toHaveText('草津温泉');
-  await page.evaluate(() => TabiLang.set('ja'));
-  await expect(spring.locator('h3')).toHaveText('草津温泉');
-  await expect(spring.locator('.showcase-original')).toBeHidden();
-  expect(Object.values(counts)).toEqual([1, 1, 1]);
+  await expect(festival.locator('[data-field="shots"]')).toHaveText(showcaseMessages.es.festivals.gion_festival.shots);
+  await expect(festival.locator('a')).toHaveAttribute('href', href);
+  expect(await scroller.evaluate(el => el.scrollLeft)).toBe(scroll);
+  await expect(festival.locator('.showcase-original')).toHaveText('祇園祭');
+  expect(Object.values(counts)).toEqual([1, 1]);
 });
 
-test('a failed showcase source leaves the other section usable', async ({ page }) => {
-  await page.route('**/data/hot_springs.json', route => route.fulfill({ status: 503, body: 'Unavailable' }));
+test('a failed showcase source shows a translated error state', async ({ page }) => {
+  await page.route('**/data/festivals.json', route => route.fulfill({ status: 503, body: 'Unavailable' }));
   await page.goto('./?lang=es');
-  await expect(page.locator('#hotSpringCardsScroller')).toHaveAttribute('data-state', 'error');
-  await expect(page.locator('#hotSpringCardsScroller')).toHaveText('No se puede cargar. Inténtalo más tarde.');
-  await expect(page.locator('#festivalCardsScroller [data-showcase-id]')).toHaveCount(6);
-  await expect(page.locator('#festivalCardsScroller [data-showcase-id="nagaoka"] h3')).toHaveText(showcaseMessages.es.festivals.nagaoka.name);
+  await expect(page.locator('#festivalCardsScroller')).toHaveAttribute('data-state', 'error');
+  await expect(page.locator('#festivalCardsScroller')).toHaveText('No se puede cargar. Inténtalo más tarde.');
 });
 
 test('a failed showcase dictionary preserves source cards and explains the fallback', async ({ page }) => {
   await page.route('**/data/home_showcase_translations.json', route => route.fulfill({ status: 503, body: 'Unavailable' }));
   await page.goto('./?lang=en');
-  await expect(page.locator('#hotSpringCardsScroller [data-translation-state="source"]')).toHaveCount(10);
   await expect(page.locator('#festivalCardsScroller [data-translation-state="source"]')).toHaveCount(6);
-  await expect(page.locator('#hotSpringCardsScroller [data-showcase-id="kusatsu"] h3')).toHaveText('草津溫泉');
-  await expect(page.locator('#hotSpringTranslationNotice')).toHaveText('Some content is shown in its original language.');
+  await expect(page.locator('#festivalCardsScroller [data-showcase-id="nagaoka"] h3')).toHaveText('長岡祭大花火大會');
+  await expect(page.locator('#festivalTranslationNotice')).toHaveText('Some content is shown in its original language.');
   await page.evaluate(() => TabiLang.set('es'));
   await expect(page.locator('#festivalTranslationNotice')).toHaveText('Parte del contenido se muestra en su idioma original.');
 });
 
 test('an incomplete entity falls back without hiding other translations', async ({ page }) => {
   const messages = structuredClone(showcaseMessages);
-  delete messages.es.hot_springs.kusatsu.highlights;
+  delete messages.es.festivals.nagaoka.highlights;
   await page.route('**/data/home_showcase_translations.json', route => route.fulfill({ json: messages }));
   await page.goto('./?lang=es');
-  await expect(page.locator('#hotSpringCardsScroller [data-showcase-id="kusatsu"]')).toHaveAttribute('data-translation-state', 'source');
-  await expect(page.locator('#hotSpringCardsScroller [data-showcase-id="kusatsu"] h3')).toHaveText('草津溫泉');
-  await expect(page.locator('#hotSpringCardsScroller [data-translation-state="translated"]')).toHaveCount(9);
-  await expect(page.locator('#hotSpringTranslationNotice')).toBeVisible();
-  await expect(page.locator('#festivalTranslationNotice')).toBeHidden();
+  await expect(page.locator('#festivalCardsScroller [data-showcase-id="nagaoka"]')).toHaveAttribute('data-translation-state', 'source');
+  await expect(page.locator('#festivalCardsScroller [data-showcase-id="nagaoka"] h3')).toHaveText('長岡祭大花火大會');
+  await expect(page.locator('#festivalCardsScroller [data-translation-state="translated"]')).toHaveCount(5);
+  await expect(page.locator('#festivalTranslationNotice')).toBeVisible();
 });
 
 test('showcase copy is rendered as text and never as executable markup', async ({ page }) => {
   const messages = structuredClone(showcaseMessages);
   const injected = '<img src=x onerror="window.showcaseInjected=true">';
-  messages.en.hot_springs.kusatsu.name = injected;
-  messages.en.hot_springs.kusatsu.highlights = '<script>window.showcaseInjected=true</script>';
+  messages.en.festivals.nagaoka.name = injected;
+  messages.en.festivals.nagaoka.highlights = '<script>window.showcaseInjected=true</script>';
   await page.route('**/data/home_showcase_translations.json', route => route.fulfill({ json: messages }));
   await page.goto('./?lang=en');
-  const card = page.locator('#hotSpringCardsScroller [data-showcase-id="kusatsu"]');
+  const card = page.locator('#festivalCardsScroller [data-showcase-id="nagaoka"]');
   await expect(card.locator('h3')).toHaveText(injected);
   await expect(card.locator('img')).toHaveCount(1);
   await expect(card.locator('img')).toHaveAttribute('alt', injected);
@@ -391,7 +374,6 @@ test('empty showcase data shows a translated empty state', async ({ page }) => {
   await page.goto('./?lang=ja');
   await expect(page.locator('#festivalCardsScroller')).toHaveAttribute('data-state', 'empty');
   await expect(page.locator('#festivalCardsScroller')).toHaveText('現在、情報はありません。');
-  await expect(page.locator('#hotSpringCardsScroller [data-showcase-id]')).toHaveCount(10);
 });
 
 test('saved places translate on display and export while stored source stays canonical', async ({ page }) => {

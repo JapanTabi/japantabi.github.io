@@ -853,6 +853,10 @@
         {
           "file": "src/index.html",
           "kind": "ui"
+        },
+        {
+          "file": "public/js/tabi_core.js",
+          "kind": "ui"
         }
       ]
     },
@@ -1201,15 +1205,6 @@
         {
           "file": "src/index.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s01c8d1d37f08fd93": {
-      "source": "由布院溫泉_飯店旅館",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -2474,15 +2469,6 @@
         }
       ]
     },
-    "s03d2f8221c953eab": {
-      "source": "女性票選最愛第一名",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s03d3cb71a3ca380c": {
       "source": "小豆島",
       "uses": [
@@ -2650,15 +2636,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s04077b74d2c2a324": {
-      "source": "日本三大名泉之一",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -2964,15 +2941,6 @@
         {
           "file": "src/japan_inbound_rankings.html",
           "kind": "script"
-        }
-      ]
-    },
-    "s04696a91c68e5729": {
-      "source": "別府八湯",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -6372,15 +6340,6 @@
         }
       ]
     },
-    "s099031ef216f1bac": {
-      "source": "金之湯（公共浴場）、銀之湯、太閣之湯",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s0990b92b633ecd21": {
       "source": "⏱️ 東京 ⇄ 輕井澤 1 小時 05 分 / 金澤 2 小時 28 分 ｜ 🍼 7號車多功能室",
       "uses": [
@@ -9659,15 +9618,6 @@
         }
       ]
     },
-    "s0e0c88419c13ac16": {
-      "source": "登別温泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s0e12f067cf5e527a": {
       "source": "樹齡800年巨大神木銀杏",
       "uses": [
@@ -9962,15 +9912,6 @@
         }
       ]
     },
-    "s0ea4ba1132af631b": {
-      "source": "消化系統、舒緩神經痛、消除疲勞",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s0ea70ffecd8731dd": {
       "source": "飛驒",
       "uses": [
@@ -10049,15 +9990,6 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s0ed5d2de426b5c3c": {
-      "source": "豐臣秀吉極度鍾愛的千年名湯，罕見同時擁有富含鐵質鹽分的紅褐色「金泉」與透明碳酸的「銀泉」。",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -11350,15 +11282,6 @@
         {
           "file": "src/japan_special_edition.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s10aa6e906d48905d": {
-      "source": "登別溫泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -12657,15 +12580,6 @@
         }
       ]
     },
-    "s12aa9958f964d1bb": {
-      "source": "浴衣木屐柳樹古街",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s12ad25bb213b121f": {
       "source": "瀨長島看飛機夕陽",
       "uses": [
@@ -12770,15 +12684,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s12d4856094358736": {
-      "source": "箱根溫泉鄉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -13413,15 +13318,6 @@
         }
       ]
     },
-    "s13ac0707d742e1bc": {
-      "source": "統一和風深山秘境古街",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s13ad9d25642e2431": {
       "source": "大阪最南端的鐵道賞櫻名所，山中川河道與鐵軌兩側開滿千本櫻，月台上即可拍攝列車鑽入櫻花隧道的經典鏡頭。",
       "uses": [
@@ -13798,15 +13694,6 @@
       "uses": [
         {
           "file": "public/data/all_airports_gallery_db.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s144fcda9b2a0aafc": {
-      "source": "JR 大阪站搭乘特急「東方白鶴（Kounotori）」約 2.5 小時直達城崎溫泉站",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -14349,15 +14236,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s1519549b36363cc3": {
-      "source": "山形縣",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -16313,15 +16191,6 @@
         }
       ]
     },
-    "s17ecac46a3386845": {
-      "source": "金鱗湖晨霧仙境",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s17eee0e811ccc98f": {
       "source": "二世谷希爾頓度假飯店 (出門即纜車＋羊蹄山露天溫泉)",
       "uses": [
@@ -16386,15 +16255,6 @@
         {
           "file": "src/japan_charter_rental.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s18005d2c53c00bff": {
-      "source": "富士山壯麗視野",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -16465,15 +16325,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s18159ae9c11a4735": {
-      "source": "湯畑奇觀",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -17439,15 +17290,6 @@
         }
       ]
     },
-    "s1975b86f14a540db": {
-      "source": "銀山溫泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s197ce4da42ede87c": {
       "source": "陣太鼓紅豆糕、熊本熊限定點心禮盒、阿蘇小國牛奶夾心餅",
       "uses": [
@@ -18312,15 +18154,6 @@
         }
       ]
     },
-    "s1ac92243c2a63efe": {
-      "source": "♨️ 日本名湯百選 ｜ 極上溫泉案內",
-      "uses": [
-        {
-          "file": "src/index.html",
-          "kind": "ui"
-        }
-      ]
-    },
     "s1acd7ffb7c3881eb": {
       "source": "「火影忍者×博人傳 富士木葉隱村」",
       "uses": [
@@ -19148,15 +18981,6 @@
         }
       ]
     },
-    "s1c0e82e8ca5d358b": {
-      "source": "單純泉・氯化物泉・硫磺泉（箱根十七湯多元泉質）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s1c16e75b1f1624d9": {
       "source": "擁有1300年歷史的天台宗名剎。契山麓庭園內5萬株杜鵑盛開的同時，古木藤棚也迎來滿開，紅白相襯令人沉醉。",
       "uses": [
@@ -19244,6 +19068,15 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
+        }
+      ]
+    },
+    "s1c25ed0ee4c05529": {
+      "source": "くもり 夕方 から 雪",
+      "uses": [
+        {
+          "file": "public/data/weather_today.json",
+          "kind": "data"
         }
       ]
     },
@@ -19497,36 +19330,8 @@
       "source": "繁體中文",
       "uses": [
         {
-          "file": "src/index.html",
+          "file": "public/js/lang_switcher.js",
           "kind": "script"
-        },
-        {
-          "file": "src/index.html",
-          "kind": "text"
-        },
-        {
-          "file": "src/japan_charter_rental.html",
-          "kind": "script"
-        },
-        {
-          "file": "src/japan_charter_rental.html",
-          "kind": "text"
-        },
-        {
-          "file": "src/japan_entry_rules.html",
-          "kind": "script"
-        },
-        {
-          "file": "src/japan_entry_rules.html",
-          "kind": "text"
-        },
-        {
-          "file": "src/japan_flight_deals.html",
-          "kind": "script"
-        },
-        {
-          "file": "src/japan_flight_deals.html",
-          "kind": "text"
         }
       ]
     },
@@ -19681,15 +19486,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s1cbc9a8a800ac4fd": {
-      "source": "由布院温泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -20294,15 +20090,6 @@
         }
       ]
     },
-    "s1d84f38005dc5b2d": {
-      "source": "小田急浪漫特快直達",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s1d859ad2ef690412": {
       "source": "｜ 電話導航輸入：0980-54-8515（御菓子御殿名護店）。",
       "uses": [
@@ -20513,15 +20300,6 @@
       "uses": [
         {
           "file": "public/data/all_airports_gallery_db.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s1dc59acdcad19f70": {
-      "source": "大湯沼天然足湯",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -20864,15 +20642,6 @@
         }
       ]
     },
-    "s1e4cc4590764bef0": {
-      "source": "晴れ 所により 昼前 まで 霧",
-      "uses": [
-        {
-          "file": "public/data/weather_today.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s1e4d519b66405bbf": {
       "source": "秘湯訂房導覽",
       "uses": [
@@ -20950,15 +20719,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s1e66f38f9ffaf8ee": {
-      "source": "晴れ 夕方 から くもり 所により 夜遅く 雨",
-      "uses": [
-        {
-          "file": "public/data/weather_today.json",
           "kind": "data"
         }
       ]
@@ -22886,15 +22646,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s211ebc1d66d4b505": {
-      "source": "由布岳溫泉、夢想園露天風呂、下湯（金鱗湖畔混浴）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -25642,15 +25393,6 @@
         }
       ]
     },
-    "s25194dbf9ed3942c": {
-      "source": "酸性泉・硫磺泉（PH值約 2.1 強酸性）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s251de6f1a0d86468": {
       "source": "從東京自駕沿東名高速 ➔ 小田原厚木道路約 2 小時即達",
       "uses": [
@@ -25720,15 +25462,6 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s25489f40dd127b8e": {
-      "source": "晴天率 94%",
-      "uses": [
-        {
-          "file": "public/data/snow_today.json",
-          "kind": "data"
         }
       ]
     },
@@ -25836,15 +25569,6 @@
         {
           "file": "src/index.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s25712299c994376c": {
-      "source": "白鷺之湯、噴泉池（河原露天）、幸乃湯",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -26536,15 +26260,6 @@
         }
       ]
     },
-    "s2659848cb291155d": {
-      "source": "赤鬼青鬼守護神",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s265c83bc9759ba26": {
       "source": "現點日式拉麵・生啤與清酒・靜音睡眠椅",
       "uses": [
@@ -27173,15 +26888,6 @@
         }
       ]
     },
-    "s273488a1678ded7c": {
-      "source": "熊本站或福岡天神搭乘「九州橫斷巴士」或高速巴士直達黑川溫泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s273d26c50c682069": {
       "source": "道頓堀 今井 烏龍麵",
       "uses": [
@@ -27307,15 +27013,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s27695bbf787ac145": {
-      "source": "湯之坪歐風街區",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -27682,15 +27379,6 @@
       "uses": [
         {
           "file": "public/data/all_airports_gallery_db.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s27e5ccd268f9c4fb": {
-      "source": "銀山溫泉_飯店旅館",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -28070,6 +27758,15 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
+          "kind": "data"
+        }
+      ]
+    },
+    "s287ecfe68007a293": {
+      "source": "富士天神山",
+      "uses": [
+        {
+          "file": "public/data/snow_today.json",
           "kind": "data"
         }
       ]
@@ -30993,15 +30690,6 @@
         }
       ]
     },
-    "s2ce3b108a95c36bb": {
-      "source": "城崎溫泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s2ce9cc9c6b2c00d0": {
       "source": "對面收費立體停車場",
       "uses": [
@@ -33129,15 +32817,6 @@
         }
       ]
     },
-    "s2fc9965f16412eb0": {
-      "source": "山形新幹線「大石田站」下車，搭乘路線巴士「銀山線」約 40 分鐘抵達",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s2fcac18e8516224c": {
       "source": "優良 (煙霧向湖心擴散)",
       "uses": [
@@ -33294,6 +32973,15 @@
         }
       ]
     },
+    "s301041bd9f225153": {
+      "source": "預估積雪 36cm",
+      "uses": [
+        {
+          "file": "public/data/snow_today.json",
+          "kind": "data"
+        }
+      ]
+    },
     "s301362ad30bd2f1f": {
       "source": "倉敷美觀地區 有鄰庵 ＆ 舟券抹茶屋",
       "uses": [
@@ -33335,15 +33023,6 @@
       "uses": [
         {
           "file": "public/data/theme_parks.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s302c70113c7ca4ca": {
-      "source": "鹼性單純泉（PH值 9.18 天使美肌湯）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -33869,15 +33548,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s3104d4e5af59f767": {
-      "source": "地獄七湯奇觀",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -35374,43 +35044,6 @@
         }
       ]
     },
-    "s332a722234e1fa67": {
-      "source": "切換語言",
-      "uses": [
-        {
-          "file": "src/index.html",
-          "kind": "attribute"
-        },
-        {
-          "file": "src/japan_charter_rental.html",
-          "kind": "attribute"
-        },
-        {
-          "file": "src/japan_entry_rules.html",
-          "kind": "attribute"
-        },
-        {
-          "file": "src/japan_flight_deals.html",
-          "kind": "attribute"
-        },
-        {
-          "file": "src/japan_inbound_rankings.html",
-          "kind": "attribute"
-        },
-        {
-          "file": "src/japan_okinawa_drive.html",
-          "kind": "attribute"
-        },
-        {
-          "file": "src/japan_special_edition.html",
-          "kind": "attribute"
-        },
-        {
-          "file": "src/japan_special_edition_fuji.html",
-          "kind": "attribute"
-        }
-      ]
-    },
     "s3331fa26296461b4": {
       "source": "🏨 推薦住宿：",
       "uses": [
@@ -35652,15 +35285,6 @@
         }
       ]
     },
-    "s3387573fea3b555e": {
-      "source": "關節痛、腰痛、血液循環促進",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s3388293aa6dde683": {
       "source": "善治郎 炭烤厚切牛舌",
       "uses": [
@@ -35783,15 +35407,6 @@
       "uses": [
         {
           "file": "public/data/okinawa_spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s33c8bc778eedc611": {
-      "source": "北海道最具代表性的溫泉之鄉，地獄谷噴氣孔滾沸震撼，多達九種相異泉質齊聚，被譽為溫泉的活地質博物館。",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -35927,15 +35542,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s33fc973ec48a554d": {
-      "source": "岐阜縣",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -38734,15 +38340,6 @@
         }
       ]
     },
-    "s38440f0700941178": {
-      "source": "硫磺泉・食鹽泉・明礬泉（多達9種不同泉質）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s385713ae11bc2236": {
       "source": "，還能無限次使用天然溫泉大浴場「THE SPA」露天風呂消除疲勞！",
       "uses": [
@@ -39271,15 +38868,6 @@
       "uses": [
         {
           "file": "public/data/season_upload_config.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s3907c3ad4f137189": {
-      "source": "城崎温泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -43147,15 +42735,6 @@
         }
       ]
     },
-    "s3e7e4baba1397605": {
-      "source": "JR 札幌站搭乘特急北斗號約 70 分鐘至登別站，轉乘道南巴士約 15 分鐘",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s3e8100933e876c21": {
       "source": "世界遺產弘法大師真言宗總本山，高55米國寶五重塔在夜間投射燈下照亮盛開巨型不二櫻，瓢池倒影極其壯闊。",
       "uses": [
@@ -44598,15 +44177,6 @@
         }
       ]
     },
-    "s40ad7e1d44281eea": {
-      "source": "一泊二食空房 ➔",
-      "uses": [
-        {
-          "file": "public/js/pages/home/showcases.js",
-          "kind": "script"
-        }
-      ]
-    },
     "s40b5f9e1d2436b3f": {
       "source": "鶴之湯訂房",
       "uses": [
@@ -45598,15 +45168,6 @@
         {
           "file": "src/japan_special_edition.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s4211a28e0f3de41a": {
-      "source": "肌膚柔嫩滑順、神經痛、身心舒緩",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -47377,15 +46938,6 @@
         }
       ]
     },
-    "s449c878ae98f6be4": {
-      "source": "溪流深山露天風呂",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s44a02c35059b059c": {
       "source": "道の駅 阿蘇",
       "uses": [
@@ -48354,15 +47906,6 @@
         }
       ]
     },
-    "s462b5b836fb21477": {
-      "source": "被譽為天下三大名泉的「美人湯」，泉質質地如同精華液般濃潤滑順，搭配飛驒川水岸風情與高檔飛驒牛懷石料理。",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s462f672cac1c6aa1": {
       "source": "伊豆海天巡航線",
       "uses": [
@@ -48898,6 +48441,10 @@
         {
           "file": "src/index.html",
           "kind": "attribute"
+        },
+        {
+          "file": "public/js/tabi_core.js",
+          "kind": "script"
         }
       ]
     },
@@ -49503,15 +49050,6 @@
         }
       ]
     },
-    "s47d014dfa46fe3cb": {
-      "source": "黑川溫泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s47d18d70bc4da0ba": {
       "source": "🚌 富士急行河口湖站搭乘登山巴士",
       "uses": [
@@ -49557,15 +49095,6 @@
         },
         {
           "file": "public/data/trains_database.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s47e62d670b3d8396": {
-      "source": "群馬縣",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -52821,15 +52350,6 @@
         }
       ]
     },
-    "s4cbd93a5878117f3": {
-      "source": "極佳去角質效果、肌膚柔滑、風濕改善",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s4cc07dab033b44e5": {
       "source": "車內全程播放浪漫爵士名曲",
       "uses": [
@@ -54414,15 +53934,6 @@
         }
       ]
     },
-    "s4f34a5c35af6bfc1": {
-      "source": "異位性皮膚炎、慢性皮膚病、手足冰冷",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s4f3641d7c47abf04": {
       "source": "大會規格",
       "uses": [
@@ -55004,15 +54515,6 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s50175d24bf0b1f18": {
-      "source": "別府温泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -57224,15 +56726,6 @@
         }
       ]
     },
-    "s536febe54c4a7f8c": {
-      "source": "弱酸性單純泉・含硫磺泉（三十間旅館各有專屬泉脈）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s53713942b252d780": {
       "source": "豪斯登堡攻略 (Huis Ten Bosch)",
       "uses": [
@@ -58943,15 +58436,6 @@
         {
           "file": "src/japan_special_edition.html",
           "kind": "attribute"
-        }
-      ]
-    },
-    "s55d9ee9347fb3cce": {
-      "source": "千本柳樹太鼓橋",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -61756,15 +61240,6 @@
         }
       ]
     },
-    "s59c0937fe2afaeb1": {
-      "source": "JR 小倉站或博多站搭乘特急「音速號（Sonic）」直達別府站",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s59c151d931a24531": {
       "source": "びわ湖大花火大會 (滋賀大津港)",
       "uses": [
@@ -62145,15 +61620,6 @@
         }
       ]
     },
-    "s5a4efa705c53f8f2": {
-      "source": "東京近郊首選溫泉鄉，自江戶時代即為名湯，擁有高達十七處泉源聚落，可一邊泡湯一邊遠眺富士山絕景。",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s5a4faabb45918347": {
       "source": "午後即座無虛席",
       "uses": [
@@ -62204,15 +61670,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s5a5b7de94acb0706": {
-      "source": "銀山温泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -66168,15 +65625,6 @@
         }
       ]
     },
-    "s604c5cf815987258": {
-      "source": "持「入湯手形」可任選 3 處黑川旅館露天風呂（如山之宿新明館的洞窟風呂）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s604da3b4fd0e6d35": {
       "source": "全部 23 區",
       "uses": [
@@ -67322,15 +66770,6 @@
         }
       ]
     },
-    "s61fa976074e6068c": {
-      "source": "日歸推薦",
-      "uses": [
-        {
-          "file": "public/js/pages/home/showcases.js",
-          "kind": "script"
-        }
-      ]
-    },
     "s61fff0d120e6f6ed": {
       "source": "打上發數",
       "uses": [
@@ -67906,10 +67345,6 @@
     "s62d3052e9fec88dd": {
       "source": "熊本縣",
       "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        },
         {
           "file": "public/data/roadside_stations.json",
           "kind": "data"
@@ -69808,15 +69243,6 @@
         }
       ]
     },
-    "s65dee690ed6103b8": {
-      "source": "殺菌美肌、神經痛、疲勞消除",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s65dfa2cfe50b87fa": {
       "source": "倒數開射",
       "uses": [
@@ -69871,6 +69297,15 @@
       "uses": [
         {
           "file": "public/data/spots.json",
+          "kind": "data"
+        }
+      ]
+    },
+    "s65ef2cc0bc7a4c82": {
+      "source": "くもり 時々 晴れ",
+      "uses": [
+        {
+          "file": "public/data/weather_today.json",
           "kind": "data"
         }
       ]
@@ -70267,15 +69702,6 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s669c697b333483a0": {
-      "source": "銀泉清澈美肌氣泡",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -71652,15 +71078,6 @@
         }
       ]
     },
-    "s685b2fecbeaafb05": {
-      "source": "大分縣",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s685c87b8805af42d": {
       "source": "潮汐雕琢的平內海中溫泉 ＆ 千尋瀑布",
       "uses": [
@@ -72046,15 +71463,6 @@
         }
       ]
     },
-    "s68cdc1d73b522e04": {
-      "source": "箱根温泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s68cdc6c46d1ecad5": {
       "source": "箕面大瀑布火紅楓葉 ＆ 勝尾寺滿山達摩紅葉",
       "uses": [
@@ -72145,15 +71553,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s690529a377deed3e": {
-      "source": "下呂溫泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -73001,15 +72400,6 @@
         }
       ]
     },
-    "s6a9c2f4a7f4036cb": {
-      "source": "♨️ 日本名湯",
-      "uses": [
-        {
-          "file": "src/index.html",
-          "kind": "ui"
-        }
-      ]
-    },
     "s6a9cbd0e1461ea50": {
       "source": "、肥美炙燒鮭魚腹串（¥600）、炸海膽干貝串，以及每盒僅 ¥500～¥1,000 的黑鮪魚大腹、生海膽與沖繩特色青衣魚（イラブチャー）生魚片！買滿整桌海味後，還可搭配魚市場名物「濃厚魚汁味噌湯（イマイユ汁）」，在半戶外木桌區大快朵頤。",
       "uses": [
@@ -73473,15 +72863,6 @@
         {
           "file": "src/index.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s6b34a5f584abc2fe": {
-      "source": "箱根小涌園 Yunessun、天山湯治鄉、箱根湯寮",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -75876,15 +75257,6 @@
         }
       ]
     },
-    "s6e8470884bf9dca0": {
-      "source": "七大外湯巡禮",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s6e8652c707e0d198": {
       "source": "永觀堂夜楓門票",
       "uses": [
@@ -77092,15 +76464,6 @@
       "uses": [
         {
           "file": "public/data/okinawa_spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s702c455a595bd09b": {
-      "source": "深山秘境溫泉街的最高典範，全鎮景觀無招牌看板污染，購買一枚杉木「入湯手形」即可任選三家露天風呂泡湯。",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -78346,15 +77709,6 @@
         {
           "file": "src/japan_special_edition.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s723dff2592e1bfdb": {
-      "source": "日本三大名泉之首",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -79861,15 +79215,6 @@
         }
       ]
     },
-    "s74425377959d03c7": {
-      "source": "草津溫泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s744814004f9667fa": {
       "source": "沖繩租車自駕注意、保險理賠 ＆ 緊急救援完整指南",
       "uses": [
@@ -80497,15 +79842,6 @@
         }
       ]
     },
-    "s75422a0b2ca830b6": {
-      "source": "食鹽泉・弱放射能泉（中性低張性泉）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s7544ceade3185af4": {
       "source": "道の駅 許田（Yanbaru 物產中心）",
       "uses": [
@@ -80529,15 +79865,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s7551041af2511c50": {
-      "source": "晴れ",
-      "uses": [
-        {
-          "file": "public/data/weather_today.json",
           "kind": "data"
         }
       ]
@@ -80721,15 +80048,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s75b396b56eee3902": {
-      "source": "地獄谷壯觀火山地形",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -81850,36 +81168,8 @@
       "source": "日本語",
       "uses": [
         {
-          "file": "src/index.html",
+          "file": "public/js/lang_switcher.js",
           "kind": "script"
-        },
-        {
-          "file": "src/index.html",
-          "kind": "text"
-        },
-        {
-          "file": "src/japan_charter_rental.html",
-          "kind": "script"
-        },
-        {
-          "file": "src/japan_charter_rental.html",
-          "kind": "text"
-        },
-        {
-          "file": "src/japan_entry_rules.html",
-          "kind": "script"
-        },
-        {
-          "file": "src/japan_entry_rules.html",
-          "kind": "text"
-        },
-        {
-          "file": "src/japan_flight_deals.html",
-          "kind": "script"
-        },
-        {
-          "file": "src/japan_flight_deals.html",
-          "kind": "text"
         }
       ]
     },
@@ -82036,15 +81326,6 @@
       "uses": [
         {
           "file": "public/data/resorts.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s77a0ddb408ddd700": {
-      "source": "下呂溫泉_飯店旅館",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -82461,15 +81742,6 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s782f78bc61ffdb74": {
-      "source": "草津・箱根・有馬・城崎・由布院 ｜ 官方泉質與日歸外湯指南",
-      "uses": [
-        {
-          "file": "src/index.html",
-          "kind": "ui"
         }
       ]
     },
@@ -83293,15 +82565,6 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s796b0b85ff0d2f06": {
-      "source": "溫泉百貨公司美名",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -84298,15 +83561,6 @@
         }
       ]
     },
-    "s7b3712be7dde0eda": {
-      "source": "切傷、燙傷、動脈硬化、美膚保濕",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s7b38d9084da825ed": {
       "source": "中國 (10)",
       "uses": [
@@ -84884,15 +84138,6 @@
         }
       ]
     },
-    "s7be3be18bf951a43": {
-      "source": "金泉紅褐色高保溫",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s7be602c153fccb28": {
       "source": "愛媛 松山城山頂本丸 登城步道紫藤",
       "uses": [
@@ -85153,15 +84398,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s7c601fb7e5c3dabb": {
-      "source": "溫泉湧出量全日本之冠，整個市區被溫泉白煙籠罩，擁有海地獄、血池地獄等奇景，竹瓦溫泉的熱砂浴更是一絕。",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -86349,15 +85585,6 @@
         },
         {
           "file": "public/data/trains_database.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s7e65fbccfe370b4e": {
-      "source": "黒川温泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -89218,15 +88445,6 @@
         }
       ]
     },
-    "s827a992a64f5695a": {
-      "source": "城崎溫泉_飯店旅館",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s827b602a161a1c47": {
       "source": "鶴之湯源泉名湯・爐端燒香魚・百年和風木造榻榻米",
       "uses": [
@@ -90052,15 +89270,6 @@
       "uses": [
         {
           "file": "public/data/routes_data.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s83bc6d0402a2c1f0": {
-      "source": "黑川溫泉_飯店旅館",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -94481,15 +93690,6 @@
         }
       ]
     },
-    "s89ca030cf116ea74": {
-      "source": "大正浪漫三四層木造建築",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s89ca83c6902533a1": {
       "source": "🟡 提前 14 天可訂",
       "uses": [
@@ -94581,15 +93781,6 @@
         {
           "file": "src/japan_special_edition.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s89e98396d24187d8": {
-      "source": "身心調適、舒解壓力、關節舒緩",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -95019,15 +94210,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s8a6d36ba82ee2e73": {
-      "source": "金泉（含鐵強鹽泉）與 銀泉（碳酸泉・氡泉）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -95700,15 +94882,6 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s8b2d2c530897a74a": {
-      "source": "冬日夢幻積雪童話",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -97436,15 +96609,6 @@
         }
       ]
     },
-    "s8da100c3ff3a0f54": {
-      "source": "神戶三宮搭乘高速巴士約 30 分鐘，或大阪梅田搭乘直達高速巴士約 55 分鐘",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s8da47233e30df381": {
       "source": "西瀨戶自動車道伯方島IC開車10分鐘",
       "uses": [
@@ -97891,15 +97055,6 @@
         {
           "file": "src/index.html",
           "kind": "ui"
-        }
-      ]
-    },
-    "s8e58e0cb0d0e557e": {
-      "source": "JR 吾妻線「長野原草津口站」轉搭 JR 巴士約 25 分鐘直達草津溫泉巴士總站",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -99399,15 +98554,6 @@
         }
       ]
     },
-    "s90292dc23ae778a4": {
-      "source": "神隱少女油屋原型靈感",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s9029c7c3ec02cd10": {
       "source": "4.8 (4.6萬則評價)",
       "uses": [
@@ -100473,15 +99619,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s91a517c88fecf412": {
-      "source": "如同穿越回大正時代的浪漫溫泉街，多層木造瓦頂旅館沿銀山川兩岸排列，傍晚黃色瓦斯燈與冬日雪景如詩如畫。",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -101812,15 +100949,6 @@
         }
       ]
     },
-    "s93a3279e01f9ee43": {
-      "source": "夢元佐木之湯、登別格蘭飯店日歸風呂",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s93a3904b79103efc": {
       "source": "🌷 正在開 (5~7分開)",
       "uses": [
@@ -103007,15 +102135,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s950313fb7c07b753": {
-      "source": "白銀之湯（建築大師隈研吾設計）、しろがね湯、共同浴場",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -104937,6 +104056,15 @@
         }
       ]
     },
+    "s97dc181c4402caad": {
+      "source": "くもり 所により 明け方 雨",
+      "uses": [
+        {
+          "file": "public/data/weather_today.json",
+          "kind": "data"
+        }
+      ]
+    },
     "s97ddfd391dd98165": {
       "source": "￥26,000 起",
       "uses": [
@@ -105698,15 +104826,6 @@
         }
       ]
     },
-    "s98e7b19dee5d7ecd": {
-      "source": "下呂温泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s98efb6dcb28e2e5e": {
       "source": "ZXQVAR0QXZ 特派員實地報導",
       "uses": [
@@ -105967,36 +105086,8 @@
       "source": "简体中文",
       "uses": [
         {
-          "file": "src/index.html",
+          "file": "public/js/lang_switcher.js",
           "kind": "script"
-        },
-        {
-          "file": "src/index.html",
-          "kind": "text"
-        },
-        {
-          "file": "src/japan_charter_rental.html",
-          "kind": "script"
-        },
-        {
-          "file": "src/japan_charter_rental.html",
-          "kind": "text"
-        },
-        {
-          "file": "src/japan_entry_rules.html",
-          "kind": "script"
-        },
-        {
-          "file": "src/japan_entry_rules.html",
-          "kind": "text"
-        },
-        {
-          "file": "src/japan_flight_deals.html",
-          "kind": "script"
-        },
-        {
-          "file": "src/japan_flight_deals.html",
-          "kind": "text"
         }
       ]
     },
@@ -107379,15 +106470,6 @@
         }
       ]
     },
-    "s9b6cf64c8c1d708c": {
-      "source": "預估積雪 27cm",
-      "uses": [
-        {
-          "file": "public/data/snow_today.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s9b6e921bed7cb2b1": {
       "source": "- 港澳旅客：國際駕照 (IDP 1949公約) ＋ 本地駕照正本 ＋ 護照正本",
       "uses": [
@@ -107468,15 +106550,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "s9b914c942e48f6ac": {
-      "source": "含食鹽泉、碳酸氫鹽泉、硫磺泉（涵蓋世界10種泉質中的7種）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -107826,10 +106899,6 @@
       "uses": [
         {
           "file": "public/data/charter.json",
-          "kind": "data"
-        },
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -109033,6 +108102,15 @@
         }
       ]
     },
+    "s9defea0883ecd69c": {
+      "source": "24h 新雪 +3cm",
+      "uses": [
+        {
+          "file": "public/data/snow_today.json",
+          "kind": "data"
+        }
+      ]
+    },
     "s9df62b1fc5c13f06": {
       "source": "靜岡・藤枝市",
       "uses": [
@@ -109697,6 +108775,15 @@
         }
       ]
     },
+    "s9ee33ff79c0c8131": {
+      "source": "くもり 昼過ぎ から 時々 晴れ 所により 昼前 から 雨",
+      "uses": [
+        {
+          "file": "public/data/weather_today.json",
+          "kind": "data"
+        }
+      ]
+    },
     "s9ee6e3c41baf61ff": {
       "source": "全景跑道窗景・十勝鮮奶暢飲・商務辦公座",
       "uses": [
@@ -109867,15 +108954,6 @@
         }
       ]
     },
-    "s9eff02ef61f41522": {
-      "source": "保溫活血、關節筋骨、高血壓調理",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "s9eff12538fb3f416": {
       "source": "從高雅的米其林殿堂與百年品牌名店轉身，來到距離那霸機場與 ASHIBINAA Outlet 僅 15 分鐘車程的日本最南端大型魚市——",
       "uses": [
@@ -109913,15 +108991,6 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
-        }
-      ]
-    },
-    "s9f066ebdd9ca6b62": {
-      "source": "神奈川縣",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -110728,15 +109797,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "sa096e4cbfe9a97d9": {
-      "source": "城崎七大外湯（御所の湯、一の湯、鴻の湯、曼陀羅湯、地藏湯、柳湯、里の湯）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -113173,15 +112233,6 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
-        }
-      ]
-    },
-    "sa3fb79457165e5ca": {
-      "source": "兵庫縣",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -115694,15 +114745,6 @@
         }
       ]
     },
-    "sa7a4b5443b0095a3": {
-      "source": "くもり 夜 雨 所により 夕方 から 雷 を伴う",
-      "uses": [
-        {
-          "file": "public/data/weather_today.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sa7aa672a62b47c32": {
       "source": "約 18,000 發",
       "uses": [
@@ -116242,15 +115284,6 @@
       "uses": [
         {
           "file": "public/data/resorts.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "sa864c6e534a3c8c6": {
-      "source": "登別溫泉_飯店旅館",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -117105,15 +116138,6 @@
         {
           "file": "src/index.html",
           "kind": "text"
-        }
-      ]
-    },
-    "sa9bbe303f527ffd5": {
-      "source": "JR 名古屋站搭乘特急「飛驒號（Wide View Hida）」約 1.5 小時直達下呂站",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -118413,15 +117437,6 @@
         }
       ]
     },
-    "sab86083399cf954a": {
-      "source": "JR 博多站搭乘觀光列車特急「由布院之森（Yufuin no Mori）」約 2 小時 15 分鐘",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sab887acf70482b9c": {
       "source": "【自駕導航關鍵】",
       "uses": [
@@ -119064,15 +118079,6 @@
         {
           "file": "src/index.html",
           "kind": "text"
-        }
-      ]
-    },
-    "sac882293152ba364": {
-      "source": "箱根溫泉_飯店旅館",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -120102,15 +119108,6 @@
         }
       ]
     },
-    "sae0c429894655e4d": {
-      "source": "有馬溫泉_飯店旅館",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sae1555afe2d0b0e1": {
       "source": "預訂Trip.com八景島水陸一日通票",
       "uses": [
@@ -120350,6 +119347,15 @@
         {
           "file": "src/japan_entry_rules.html",
           "kind": "text"
+        }
+      ]
+    },
+    "sae7eee308d020789": {
+      "source": "くもり 昼前 から 夕方 晴れ 所により 明け方 雨",
+      "uses": [
+        {
+          "file": "public/data/weather_today.json",
+          "kind": "data"
         }
       ]
     },
@@ -123406,15 +122412,6 @@
         }
       ]
     },
-    "sb29eba5f6a166678": {
-      "source": "有馬溫泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sb2a1c1920c896d4d": {
       "source": "當代旅人不再止步於匆促的河口湖打卡，而是走入海拔900公尺的赤松林與本栖湖西岸。清晨五點，乘著加拿大獨木舟滑入籠罩淡藍色晨霧的本栖湖心，在萬籟俱寂中獨享整座靈峰由黛青轉為胭脂紅的「赤富士」瞬間。",
       "uses": [
@@ -124917,15 +123914,6 @@
         {
           "file": "src/japan_special_edition.html",
           "kind": "text"
-        }
-      ]
-    },
-    "sb4dee831ee2d3d1d": {
-      "source": "草津温泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -127727,15 +126715,6 @@
         }
       ]
     },
-    "sb8e101158ea9600a": {
-      "source": "米其林二星評價",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sb8e12082a7d0c7b8": {
       "source": "19:00 甲州甲斐特選黑毛和牛炭火懷石",
       "uses": [
@@ -129460,15 +128439,6 @@
         }
       ]
     },
-    "sbb6edc331166f791": {
-      "source": "箱根十七湯",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sbb72b0af75c3b9ba": {
       "source": "大會壓軸鳳凰煙火結束後，不要隨人潮推擠，開一罐新潟地酒慢慢收拾，22:00 再步向長岡站輕鬆進站。",
       "uses": [
@@ -130089,15 +129059,6 @@
       "uses": [
         {
           "file": "public/data/hubs.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "sbc3ccd69534ca986": {
-      "source": "別府溫泉_飯店旅館",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -136571,15 +135532,6 @@
         }
       ]
     },
-    "sc53a01daf0ee1d86": {
-      "source": "大瀧乃湯、西之河原露天風呂、御座之湯",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sc53a5d12572cf4af": {
       "source": "從「博多站」搭乘 JR 特急音速號（Sonic）至「杵築站」或「日出站」（約 1 小時 40 分鐘），出站轉乘國東觀光巴士或計程車約 10 分鐘直抵和諧樂園正門。",
       "uses": [
@@ -136723,15 +135675,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "sc55cf6430c3a44b9": {
-      "source": "飛驒川河畔飛驒牛",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -139309,15 +138252,6 @@
         }
       ]
     },
-    "sc9b8ad6cb6e44b83": {
-      "source": "日本三大古湯之一",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sc9bbc1c20ae7c9ad": {
       "source": "北陸新幹線「飯山站」轉搭野澤溫泉 Liner 巴士 (25分鐘)",
       "uses": [
@@ -139663,15 +138597,6 @@
       "uses": [
         {
           "file": "public/data/spots.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "sca2be5a09665c4e9": {
-      "source": "九州女性人氣冠軍溫泉小鎮，擁有絕美金鱗湖晨霧與由布岳景致，沿途林立文青咖啡館、B-Speak 蛋糕與高質感獨立湯屋。",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -142415,15 +141340,6 @@
         }
       ]
     },
-    "sce3da745a6494b74": {
-      "source": "美人之湯名號",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sce471545b624c18e": {
       "source": "🌸 水上浮動木棧甲板＆倒影花筏",
       "uses": [
@@ -144300,15 +143216,6 @@
         }
       ]
     },
-    "sd0c8a6207a8a9546": {
-      "source": "日本名湯百選・草津箱根有馬登別・日歸入浴與一泊二食",
-      "uses": [
-        {
-          "file": "src/index.html",
-          "kind": "attribute"
-        }
-      ]
-    },
     "sd0cc4fd77871ed3c": {
       "source": "￥8,500 起",
       "uses": [
@@ -145271,15 +144178,6 @@
         }
       ]
     },
-    "sd24b73f21c522629": {
-      "source": "24h 新雪 +1cm",
-      "uses": [
-        {
-          "file": "public/data/snow_today.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sd24bd644be694a85": {
       "source": "關西機場海灣之塔飯店 (Kansai Airport Washington Hotel)",
       "uses": [
@@ -145349,15 +144247,6 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
-        }
-      ]
-    },
-    "sd26f7c0c63b1cf9e": {
-      "source": "草津溫泉_飯店旅館",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -146940,15 +145829,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "sd4feb21369438d73": {
-      "source": "揉湯傳統表演 (湯もみ)",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -151193,15 +150073,6 @@
         }
       ]
     },
-    "sdae5ae541c915cd8": {
-      "source": "但馬牛與松葉蟹盛宴",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sdae96db12f377535": {
       "source": "￥3,200 起",
       "uses": [
@@ -151884,6 +150755,15 @@
         }
       ]
     },
+    "sdbddaa49606c39d6": {
+      "source": "晴天率 74%",
+      "uses": [
+        {
+          "file": "public/data/snow_today.json",
+          "kind": "data"
+        }
+      ]
+    },
     "sdbddeda8a2880561": {
       "source": "全日本 (140)",
       "uses": [
@@ -152516,15 +151396,6 @@
         }
       ]
     },
-    "sdca2647b26d2cb2e": {
-      "source": "有馬温泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sdcaaa0faf74b18b3": {
       "source": "白馬 山之飯店 (Hotel de L'Habit)",
       "uses": [
@@ -152960,15 +151831,6 @@
         }
       ]
     },
-    "sdd5c3425dc6b46fe": {
-      "source": "白川鄉合掌村必經",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sdd6073e32b19d947": {
       "source": "雪場官網 ↗",
       "uses": [
@@ -153056,15 +151918,6 @@
         {
           "file": "src/index.html",
           "kind": "text"
-        }
-      ]
-    },
-    "sdd7dc5f502919e5c": {
-      "source": "由布院溫泉（湯布院）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -153815,15 +152668,6 @@
         }
       ]
     },
-    "sde712c0384d3a6de": {
-      "source": "關西最具情調的溫泉街，住客穿著浴衣和木屐漫步於柳樹河畔，憑通行證暢泡「御所の湯」、「一の湯」等七大特色外湯。",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sde7d8ec205fd09fb": {
       "source": "預估未稅 ¥9,091（未扣手續費）",
       "uses": [
@@ -154537,6 +153381,15 @@
         },
         {
           "file": "public/data/trains_database.json",
+          "kind": "data"
+        }
+      ]
+    },
+    "sdf7ade6f2b0e6f75": {
+      "source": "藏王溫泉",
+      "uses": [
+        {
+          "file": "public/data/snow_today.json",
           "kind": "data"
         }
       ]
@@ -155917,10 +154770,6 @@
         },
         {
           "file": "public/data/charter.json",
-          "kind": "data"
-        },
-        {
-          "file": "public/data/snow_today.json",
           "kind": "data"
         },
         {
@@ -158517,15 +157366,6 @@
         }
       ]
     },
-    "se52b999b9a2836ec": {
-      "source": "竹瓦溫泉（砂湯）、海地獄足湯、葫蘆溫泉（ひょうたん温泉）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "se530e08bd339f3e4": {
       "source": "自駕開車 vs 叢林巴士",
       "uses": [
@@ -159270,15 +158110,6 @@
         }
       ]
     },
-    "se62523053be4b23e": {
-      "source": "查詢",
-      "uses": [
-        {
-          "file": "public/js/pages/home/showcases.js",
-          "kind": "script"
-        }
-      ]
-    },
     "se6254162def7a9bc": {
       "source": "神奈川 橫濱 日本大通歷史建築夜景與銀杏",
       "uses": [
@@ -159933,15 +158764,6 @@
         {
           "file": "src/japan_theme_parks.html",
           "kind": "text"
-        }
-      ]
-    },
-    "se70b3f0e0628d3da": {
-      "source": "含食鹽・硫化氫泉（高溫弱酸性源泉）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -162447,15 +161269,6 @@
         }
       ]
     },
-    "seabf4d5e161983bf": {
-      "source": "由布岳壯美山景",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "seac15e3af1b66e4d": {
       "source": "淺草寺 ＆ 仲見世商店街",
       "uses": [
@@ -163448,15 +162261,6 @@
         }
       ]
     },
-    "sec982229b9728e2d": {
-      "source": "湧出量全日本第一",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sec9958f0aea21c72": {
       "source": "成田/羽田",
       "uses": [
@@ -164016,15 +162820,6 @@
         }
       ]
     },
-    "sed965466b72c55d8": {
-      "source": "新宿搭乘小田急浪漫特快（Romancecar）約 85 分鐘直達「箱根湯本站」",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sed99a7051dcd333e": {
       "source": "岐阜・大垣市",
       "uses": [
@@ -164530,15 +163325,6 @@
         {
           "file": "src/japan_special_edition.html",
           "kind": "text"
-        }
-      ]
-    },
-    "see5c5b014b3b6440": {
-      "source": "入湯手形（木質通行證）",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },
@@ -165244,15 +164030,6 @@
         },
         {
           "file": "public/data/trains_database.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "sef6806aa942f87c9": {
-      "source": "白旗源泉與湯畑周邊煙霧繚繞，保留江戶時代以檜木板攪拌降溫的「揉湯」民俗表演，酸性泉質殺菌力極強。",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -168669,15 +167446,6 @@
         }
       ]
     },
-    "sf454b459e358b052": {
-      "source": "蒸氣地獄蒸料理",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sf45fd53f23bf346e": {
       "source": "第一口建議不沾任何醬汁，僅輕蘸一撮富含海洋礦物質的「沖繩天然海鹽」或搭配現磨山葵（Wasabi）。海鹽的微鹹瞬間提亮了和牛油脂的甘甜，而洋蔥絲在吸收了神戶牛與石垣牛滴落的琥珀色肉汁後，更化作令人欲罷不能的人間美味。餐前搭配一碗清爽脆口的沖繩季節鮮蔬沙拉、手作豆腐與醋漬海蘊，再佐以冰鎮 Orion 生啤酒、精選紅酒或沖繩古酒泡盛，每一口都是無可挑剔的平衡。",
       "uses": [
@@ -169162,15 +167930,6 @@
         }
       ]
     },
-    "sf51cedc65403c7f6": {
-      "source": "日本名湯",
-      "uses": [
-        {
-          "file": "src/index.html",
-          "kind": "attribute"
-        }
-      ]
-    },
     "sf51de9ef57799bf8": {
       "source": "唐招提寺特別參拜",
       "uses": [
@@ -169499,15 +168258,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "sf59f1de56204456e": {
-      "source": "自然湧出量日本第一",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -170394,6 +169144,15 @@
         }
       ]
     },
+    "sf6ee0ea2316bd051": {
+      "source": "くもり 昼前 から 昼過ぎ 雨",
+      "uses": [
+        {
+          "file": "public/data/weather_today.json",
+          "kind": "data"
+        }
+      ]
+    },
     "sf6ef1be06113a4cb": {
       "source": "NT$ 4,600 起/晚",
       "uses": [
@@ -170672,15 +169431,6 @@
       "uses": [
         {
           "file": "public/data/rankings.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "sf76c825a402f006f": {
-      "source": "冷症改善、關節痛、肌膚保濕",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -171276,15 +170026,6 @@
       "uses": [
         {
           "file": "public/data/all_airports_gallery_db.json",
-          "kind": "data"
-        }
-      ]
-    },
-    "sf84007df5ee92403": {
-      "source": "傳統竹瓦溫泉砂浴",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
           "kind": "data"
         }
       ]
@@ -172467,15 +171208,6 @@
         }
       ]
     },
-    "sf9d49d27514a4d42": {
-      "source": "銀山川瓦斯燈夜景",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sf9d69b02dde7a832": {
       "source": "水豚露天溫泉發源地",
       "uses": [
@@ -173085,15 +171817,6 @@
         }
       ]
     },
-    "sfad33877dd594e98": {
-      "source": "太閣秀吉御用名湯",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
-        }
-      ]
-    },
     "sfad510654686a5ea": {
       "source": "海風超深粉雪",
       "uses": [
@@ -173163,15 +171886,6 @@
         {
           "file": "public/js/pages/home/main.js",
           "kind": "template"
-        }
-      ]
-    },
-    "sfaf055a1b71c0ba3": {
-      "source": "單純溫泉・弱鹼性泉",
-      "uses": [
-        {
-          "file": "public/data/hot_springs.json",
-          "kind": "data"
         }
       ]
     },

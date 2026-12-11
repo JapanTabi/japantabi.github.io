@@ -57,7 +57,7 @@
 
 ## 首頁溫泉與祭典卡片內容
 
-`public/data/home_showcase_translations.json` 依「語言 → 資料種類 → 來源 ID → 欄位」管理卡片譯文。資料種類為 `hot_springs` 與 `festivals`，對應原本的同名 JSON。原始資料仍提供圖片、排名、日文正式名稱、地區及訂購關鍵字，畫面不會用譯文覆寫它們。
+`public/data/home_showcase_translations.json` 依「語言 → 資料種類 → 來源 ID → 欄位」管理卡片譯文。資料種類為 `festivals`，對應 `festivals.json`。原始資料仍提供圖片、日文正式名稱、地區及官方連結，畫面不會用譯文覆寫它們。
 
 - 溫泉卡片翻譯 `name`、`spring_quality`、`highlights`、`day_trip`。
 - 祭典卡片翻譯 `name`、`date_display`、`shots`、`badge`、`highlights`、`reserved_seats`、`transit`；`badge` 對應來源 `scale` 在第一個「・」之前的顯示標籤。

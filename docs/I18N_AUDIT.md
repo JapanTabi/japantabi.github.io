@@ -67,7 +67,6 @@
 | `resorts.json` | 27 個雪場鍵 | 218 | 票券、教練、專車、飯店資訊 |
 | `ski_resorts_list.json` | 27 筆 | 187 | 名稱、雪況敘述、亮點、交通與標籤；已有原名欄位可沿用 |
 | `season_upload_config.json` | 十個模式鍵 | 153 | 投稿標題、表單選項、相片說明、狀態標籤；`val` 不可直接當可翻譯顯示文字覆寫 |
-| `hot_springs.json` | 十筆 | 130 | 原名／英名、泉質、功效、亮點、日歸、交通 |
 | `community_feeds.json` | 23 筆 | 115 | 系統標籤、相對時間、地點；使用者名稱與原始留言另行處理 |
 | `okinawa_itinerary.json` | 四種行程 | 85 | 時間軸、停靠點與描述 |
 | `roadside_stations.json` | 六筆 | 75 | 休息站、推薦美食、設施及交通 |

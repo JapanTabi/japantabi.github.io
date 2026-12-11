@@ -1,14 +1,14 @@
 {
   "summary": {
-    "strings": 18470,
+    "strings": 18340,
     "languages": 9,
-    "numericComparisons": 37360,
+    "numericComparisons": 37256,
     "errors": 0,
     "numericReview": 0,
     "baseline": 2477,
     "resolutions": {
-      "format-equivalent": 2245,
-      "source-retired": 190,
+      "format-equivalent": 2215,
+      "source-retired": 220,
       "translation-corrected": 42
     }
   },
@@ -58,8 +58,8 @@
       "id": "s38440f0700941178",
       "source": "硫磺泉・食鹽泉・明礬泉（多達9種不同泉質）",
       "previousTranslation": "硫黄泉、食盐泉、明矾泉（多达九种不同泉质）",
-      "currentTranslation": "硫黄泉、食盐泉、明矾泉（多达九种不同泉质）",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "zh-CN",
@@ -74,8 +74,8 @@
       "id": "s604c5cf815987258",
       "source": "持「入湯手形」可任選 3 處黑川旅館露天風呂（如山之宿新明館的洞窟風呂）",
       "previousTranslation": "持“入汤手形”任选三处旅馆露天风吕，如山之宿新明馆洞窟风吕",
-      "currentTranslation": "持“入汤手形”任选三处旅馆露天风吕，如山之宿新明馆洞窟风吕",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "zh-CN",
@@ -90,8 +90,8 @@
       "id": "s9b914c942e48f6ac",
       "source": "含食鹽泉、碳酸氫鹽泉、硫磺泉（涵蓋世界10種泉質中的7種）",
       "previousTranslation": "食盐泉、碳酸氢盐泉、硫黄泉（涵盖世界十种泉质中的七种）",
-      "currentTranslation": "食盐泉、碳酸氢盐泉、硫黄泉（涵盖世界十种泉质中的七种）",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "zh-CN",
@@ -634,8 +634,8 @@
       "id": "s38440f0700941178",
       "source": "硫磺泉・食鹽泉・明礬泉（多達9種不同泉質）",
       "previousTranslation": "Sulfur, saline and alum springs, with up to nine water types",
-      "currentTranslation": "Sulfur, saline and alum springs, with up to nine water types",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "en",
@@ -1002,8 +1002,8 @@
       "id": "s604c5cf815987258",
       "source": "持「入湯手形」可任選 3 處黑川旅館露天風呂（如山之宿新明館的洞窟風呂）",
       "previousTranslation": "Use a nyūtō tegata pass for three ryokan open-air baths, such as Shinmeikan’s cave bath",
-      "currentTranslation": "Use a nyūtō tegata pass for three ryokan open-air baths, such as Shinmeikan’s cave bath",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "en",
@@ -1434,8 +1434,8 @@
       "id": "s9b914c942e48f6ac",
       "source": "含食鹽泉、碳酸氫鹽泉、硫磺泉（涵蓋世界10種泉質中的7種）",
       "previousTranslation": "Saline, bicarbonate and sulfur springs (seven of the world’s ten spring types)",
-      "currentTranslation": "Saline, bicarbonate and sulfur springs (seven of the world’s ten spring types)",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "en",
@@ -2378,8 +2378,8 @@
       "id": "s604c5cf815987258",
       "source": "持「入湯手形」可任選 3 處黑川旅館露天風呂（如山之宿新明館的洞窟風呂）",
       "previousTranslation": "入湯手形で旅館の露天風呂を三か所選択（山の宿新明館の洞窟風呂など）",
-      "currentTranslation": "入湯手形で旅館の露天風呂を三か所選択（山の宿新明館の洞窟風呂など）",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "ja",
@@ -2658,8 +2658,8 @@
       "id": "sa9bbe303f527ffd5",
       "source": "JR 名古屋站搭乘特急「飛驒號（Wide View Hida）」約 1.5 小時直達下呂站",
       "previousTranslation": "JR名古屋駅から特急「ひだ（ワイドビューひだ）」で下呂駅まで直通約1時間30分",
-      "currentTranslation": "JR名古屋駅から特急「ひだ（ワイドビューひだ）」で下呂駅まで直通約1時間30分",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "ja",
@@ -3058,8 +3058,8 @@
       "id": "s144fcda9b2a0aafc",
       "source": "JR 大阪站搭乘特急「東方白鶴（Kounotori）」約 2.5 小時直達城崎溫泉站",
       "previousTranslation": "JR 오사카역에서 특급 '고노토리'를 타고 직행 기노사키 온천역까지 약 2시간 30분",
-      "currentTranslation": "JR 오사카역에서 특급 '고노토리'를 타고 직행 기노사키 온천역까지 약 2시간 30분",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "ko",
@@ -3698,8 +3698,8 @@
       "id": "sa9bbe303f527ffd5",
       "source": "JR 名古屋站搭乘特急「飛驒號（Wide View Hida）」約 1.5 小時直達下呂站",
       "previousTranslation": "JR 나고야역에서 특급 '히다(와이드 뷰 히다)'를 타고 게로역까지 약 1시간 30분 소요",
-      "currentTranslation": "JR 나고야역에서 특급 '히다(와이드 뷰 히다)'를 타고 게로역까지 약 1시간 30분 소요",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "ko",
@@ -4746,8 +4746,8 @@
       "id": "s38440f0700941178",
       "source": "硫磺泉・食鹽泉・明礬泉（多達9種不同泉質）",
       "previousTranslation": "น้ำแร่กำมะถัน เกลือ และสารส้ม รวมมากถึงเก้าประเภท",
-      "currentTranslation": "น้ำแร่กำมะถัน เกลือ และสารส้ม รวมมากถึงเก้าประเภท",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "th",
@@ -5226,8 +5226,8 @@
       "id": "s604c5cf815987258",
       "source": "持「入湯手形」可任選 3 處黑川旅館露天風呂（如山之宿新明館的洞窟風呂）",
       "previousTranslation": "ใช้บัตรนิวโตเทงาตะเลือกบ่อเรียวกังสามแห่ง เช่น บ่อถ้ำของชินเมคัง",
-      "currentTranslation": "ใช้บัตรนิวโตเทงาตะเลือกบ่อเรียวกังสามแห่ง เช่น บ่อถ้ำของชินเมคัง",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "th",
@@ -5794,8 +5794,8 @@
       "id": "s9b914c942e48f6ac",
       "source": "含食鹽泉、碳酸氫鹽泉、硫磺泉（涵蓋世界10種泉質中的7種）",
       "previousTranslation": "น้ำแร่เกลือ ไบคาร์บอเนต และกำมะถัน (มีเจ็ดในสิบประเภทน้ำแร่ของโลก)",
-      "currentTranslation": "น้ำแร่เกลือ ไบคาร์บอเนต และกำมะถัน (มีเจ็ดในสิบประเภทน้ำแร่ของโลก)",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "th",
@@ -7274,8 +7274,8 @@
       "id": "s144fcda9b2a0aafc",
       "source": "JR 大阪站搭乘特急「東方白鶴（Kounotori）」約 2.5 小時直達城崎溫泉站",
       "previousTranslation": "Từ Ga JR Osaka, đi tàu tốc hành giới hạn \"Kounotori\" thẳng đến Ga Kinosaki Onsen trong khoảng 2,5 giờ",
-      "currentTranslation": "Từ Ga JR Osaka, đi tàu tốc hành giới hạn \"Kounotori\" thẳng đến Ga Kinosaki Onsen trong khoảng 2,5 giờ",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "vi",
@@ -7682,8 +7682,8 @@
       "id": "s25194dbf9ed3942c",
       "source": "酸性泉・硫磺泉（PH值約 2.1 強酸性）",
       "previousTranslation": "Suối axit và lưu huỳnh (axit mạnh, pH khoảng 2,1)",
-      "currentTranslation": "Suối axit và lưu huỳnh (axit mạnh, pH khoảng 2,1)",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "vi",
@@ -7938,8 +7938,8 @@
       "id": "s302c70113c7ca4ca",
       "source": "鹼性單純泉（PH值 9.18 天使美肌湯）",
       "previousTranslation": "Suối đơn thuần kiềm (pH 9,18), nổi tiếng là nước tắm đẹp da",
-      "currentTranslation": "Suối đơn thuần kiềm (pH 9,18), nổi tiếng là nước tắm đẹp da",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "vi",
@@ -8090,8 +8090,8 @@
       "id": "s38440f0700941178",
       "source": "硫磺泉・食鹽泉・明礬泉（多達9種不同泉質）",
       "previousTranslation": "Suối lưu huỳnh, muối và phèn, với tới chín loại nước khoáng",
-      "currentTranslation": "Suối lưu huỳnh, muối và phèn, với tới chín loại nước khoáng",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "vi",
@@ -8898,8 +8898,8 @@
       "id": "s604c5cf815987258",
       "source": "持「入湯手形」可任選 3 處黑川旅館露天風呂（如山之宿新明館的洞窟風呂）",
       "previousTranslation": "Dùng thẻ nyūtō tegata chọn ba bồn ngoài trời của ryokan, như bồn hang động Shinmeikan",
-      "currentTranslation": "Dùng thẻ nyūtō tegata chọn ba bồn ngoài trời của ryokan, như bồn hang động Shinmeikan",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "vi",
@@ -10042,8 +10042,8 @@
       "id": "s9b914c942e48f6ac",
       "source": "含食鹽泉、碳酸氫鹽泉、硫磺泉（涵蓋世界10種泉質中的7種）",
       "previousTranslation": "Suối muối, bicacbonat và lưu huỳnh (bảy trong mười loại nước khoáng trên thế giới)",
-      "currentTranslation": "Suối muối, bicacbonat và lưu huỳnh (bảy trong mười loại nước khoáng trên thế giới)",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "vi",
@@ -10274,8 +10274,8 @@
       "id": "sa9bbe303f527ffd5",
       "source": "JR 名古屋站搭乘特急「飛驒號（Wide View Hida）」約 1.5 小時直達下呂站",
       "previousTranslation": "Từ Ga JR Nagoya, đi tàu tốc hành giới hạn \"Hida (Wide View Hida)\" thẳng đến Ga Gero trong khoảng 1,5 giờ",
-      "currentTranslation": "Từ Ga JR Nagoya, đi tàu tốc hành giới hạn \"Hida (Wide View Hida)\" thẳng đến Ga Gero trong khoảng 1,5 giờ",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "vi",
@@ -12530,8 +12530,8 @@
       "id": "s38440f0700941178",
       "source": "硫磺泉・食鹽泉・明礬泉（多達9種不同泉質）",
       "previousTranslation": "सल्फ़र, खारे और फिटकरी युक्त झरने, कुल नौ प्रकार तक",
-      "currentTranslation": "सल्फ़र, खारे और फिटकरी युक्त झरने, कुल नौ प्रकार तक",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "hi",
@@ -12914,8 +12914,8 @@
       "id": "s604c5cf815987258",
       "source": "持「入湯手形」可任選 3 處黑川旅館露天風呂（如山之宿新明館的洞窟風呂）",
       "previousTranslation": "न्यूतो तेगाता से तीन रयोकान के खुले स्नान चुनें, जैसे शिनमेइकान का गुफा स्नान",
-      "currentTranslation": "न्यूतो तेगाता से तीन रयोकान के खुले स्नान चुनें, जैसे शिनमेइकान का गुफा स्नान",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "hi",
@@ -13442,8 +13442,8 @@
       "id": "s9b914c942e48f6ac",
       "source": "含食鹽泉、碳酸氫鹽泉、硫磺泉（涵蓋世界10種泉質中的7種）",
       "previousTranslation": "खारे, बाइकार्बोनेट और सल्फ़र युक्त झरने (विश्व के दस प्रकारों में से सात)",
-      "currentTranslation": "खारे, बाइकार्बोनेट और सल्फ़र युक्त झरने (विश्व के दस प्रकारों में से सात)",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "hi",
@@ -14818,8 +14818,8 @@
       "id": "s144fcda9b2a0aafc",
       "source": "JR 大阪站搭乘特急「東方白鶴（Kounotori）」約 2.5 小時直達城崎溫泉站",
       "previousTranslation": "Desde la estación JR Osaka, tome el expreso limitado \"Kounotori\" directamente a la estación Kinosaki Onsen en aproximadamente 2,5 horas",
-      "currentTranslation": "Desde la estación JR Osaka, tome el expreso limitado \"Kounotori\" directamente a la estación Kinosaki Onsen en aproximadamente 2,5 horas",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "es",
@@ -15290,8 +15290,8 @@
       "id": "s25194dbf9ed3942c",
       "source": "酸性泉・硫磺泉（PH值約 2.1 強酸性）",
       "previousTranslation": "Aguas ácidas y sulfurosas (acidez elevada, pH aprox. 2,1)",
-      "currentTranslation": "Aguas ácidas y sulfurosas (acidez elevada, pH aprox. 2,1)",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "es",
@@ -15610,8 +15610,8 @@
       "id": "s302c70113c7ca4ca",
       "source": "鹼性單純泉（PH值 9.18 天使美肌湯）",
       "previousTranslation": "Agua simple alcalina (pH 9,18), conocida como baño de belleza",
-      "currentTranslation": "Agua simple alcalina (pH 9,18), conocida como baño de belleza",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "es",
@@ -15762,8 +15762,8 @@
       "id": "s38440f0700941178",
       "source": "硫磺泉・食鹽泉・明礬泉（多達9種不同泉質）",
       "previousTranslation": "Aguas sulfurosas, salinas y de alumbre, con hasta nueve tipos de agua",
-      "currentTranslation": "Aguas sulfurosas, salinas y de alumbre, con hasta nueve tipos de agua",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "es",
@@ -16618,8 +16618,8 @@
       "id": "s604c5cf815987258",
       "source": "持「入湯手形」可任選 3 處黑川旅館露天風呂（如山之宿新明館的洞窟風呂）",
       "previousTranslation": "Con el pase nyūtō tegata, elige tres baños de ryokan, como el baño en cueva de Shinmeikan",
-      "currentTranslation": "Con el pase nyūtō tegata, elige tres baños de ryokan, como el baño en cueva de Shinmeikan",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "es",
@@ -17802,8 +17802,8 @@
       "id": "s9b914c942e48f6ac",
       "source": "含食鹽泉、碳酸氫鹽泉、硫磺泉（涵蓋世界10種泉質中的7種）",
       "previousTranslation": "Aguas salinas, bicarbonatadas y sulfurosas (siete de los diez tipos de aguas termales del mundo)",
-      "currentTranslation": "Aguas salinas, bicarbonatadas y sulfurosas (siete de los diez tipos de aguas termales del mundo)",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "es",
@@ -18122,8 +18122,8 @@
       "id": "sa9bbe303f527ffd5",
       "source": "JR 名古屋站搭乘特急「飛驒號（Wide View Hida）」約 1.5 小時直達下呂站",
       "previousTranslation": "Desde la estación JR Nagoya, tome el expreso limitado \"Hida (Wide View Hida)\" directamente a la estación Gero en aproximadamente 1,5 horas.",
-      "currentTranslation": "Desde la estación JR Nagoya, tome el expreso limitado \"Hida (Wide View Hida)\" directamente a la estación Gero en aproximadamente 1,5 horas.",
-      "status": "format-equivalent"
+      "currentTranslation": null,
+      "status": "source-retired"
     },
     {
       "language": "es",

@@ -1,13 +1,10 @@
 // Keep source facts and links separate from the translated card copy.
 (function () {
   var groups = {
-    hot_springs: { container: 'hotSpringCardsScroller', notice: 'hotSpringTranslationNotice', fields: ['name', 'spring_quality', 'highlights', 'day_trip'] },
     festivals: { container: 'festivalCardsScroller', notice: 'festivalTranslationNotice', fields: ['name', 'date_display', 'shots', 'badge', 'highlights', 'reserved_seats', 'transit'] }
   };
   var prefectures = {
-    '群馬縣': 'gunma', '神奈川縣': 'kanagawa', '兵庫縣': 'hyogo', '大分縣': 'oita',
-    '岐阜縣': 'gifu', '北海道': 'hokkaido', '熊本縣': 'kumamoto', '山形縣': 'yamagata',
-    '新潟縣': 'niigata', '秋田縣': 'akita', '東京都': 'tokyo', '大阪府': 'osaka',
+    '北海道': 'hokkaido', '新潟縣': 'niigata', '秋田縣': 'akita', '東京都': 'tokyo', '大阪府': 'osaka',
     '靜岡縣': 'shizuoka', '京都府': 'kyoto'
   };
   var translations = {};
@@ -59,46 +56,30 @@
     var body = card.querySelector('.showcase-body');
     var label = card.querySelector('.showcase-detail-label');
     label.lang = language;
-    if (group === 'hot_springs') {
-      badge.textContent = '#' + source.rank + ' ' + pref;
-      badge.lang = language;
-      field(card, 'meta', copy.spring_quality);
-      label.textContent = '♨️ ' + text('showcase.dayTrip', '日歸推薦') + ': ';
-      field(card, 'detail', copy.day_trip);
-      var link = document.createElement('a');
-      link.className = 'showcase-booking';
-      link.lang = language;
-      link.href = 'https://tw.trip.com/?Allianceid=9507030&SID=325761227&trip_sub1=' + encodeURIComponent(source.booking_keyword);
-      link.target = '_blank';
-      link.rel = 'noopener sponsored';
-      link.textContent = text('showcase.stay', '查詢 ' + copy.name + ' 一泊二食空房 ➔', { name: copy.name });
-      body.appendChild(link);
-    } else {
-      badge.textContent = copy.badge + ' ｜ ' + copy.date_display;
-      card.classList.add('showcase-festival');
-      var location = document.createElement('span');
-      location.className = 'showcase-location';
-      location.lang = language;
-      location.textContent = pref;
-      card.querySelector('[data-field="name"]').after(location);
-      var program = document.createElement('span');
-      program.lang = language;
-      program.textContent = text(source.id === 'gion_festival' ? 'showcase.program' : 'showcase.shots', source.id === 'gion_festival' ? '節目類型' : '煙火發數') + ': ';
-      var shots = card.querySelector('[data-field="meta"]');
-      shots.appendChild(program);
-      var count = document.createElement('span');
-      count.dataset.field = 'shots';
-      count.textContent = copy.shots;
-      shots.appendChild(count);
-      label.textContent = text('showcase.seating', '觀賞席') + ': ';
-      field(card, 'detail', copy.reserved_seats);
-      var transit = document.createElement('p');
-      transit.className = 'showcase-transit';
-      transit.dataset.field = 'transit';
-      transit.textContent = '🚇 ' + copy.transit;
-      body.appendChild(transit);
-      if (source.official_url) { var official = document.createElement('a'); official.href = source.official_url; official.textContent = text('showcase.official', '查看官方日期與活動公告'); official.target = '_blank'; official.rel = 'noopener noreferrer'; body.appendChild(official); }
-    }
+    badge.textContent = copy.badge + ' ｜ ' + copy.date_display;
+    card.classList.add('showcase-festival');
+    var location = document.createElement('span');
+    location.className = 'showcase-location';
+    location.lang = language;
+    location.textContent = pref;
+    card.querySelector('[data-field="name"]').after(location);
+    var program = document.createElement('span');
+    program.lang = language;
+    program.textContent = text(source.id === 'gion_festival' ? 'showcase.program' : 'showcase.shots', source.id === 'gion_festival' ? '節目類型' : '煙火發數') + ': ';
+    var shots = card.querySelector('[data-field="meta"]');
+    shots.appendChild(program);
+    var count = document.createElement('span');
+    count.dataset.field = 'shots';
+    count.textContent = copy.shots;
+    shots.appendChild(count);
+    label.textContent = text('showcase.seating', '觀賞席') + ': ';
+    field(card, 'detail', copy.reserved_seats);
+    var transit = document.createElement('p');
+    transit.className = 'showcase-transit';
+    transit.dataset.field = 'transit';
+    transit.textContent = '🚇 ' + copy.transit;
+    body.appendChild(transit);
+    if (source.official_url) { var official = document.createElement('a'); official.href = source.official_url; official.textContent = text('showcase.official', '查看官方日期與活動公告'); official.target = '_blank'; official.rel = 'noopener noreferrer'; body.appendChild(official); }
     return card;
   }
   function render(group) {

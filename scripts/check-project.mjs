@@ -42,7 +42,6 @@ for (const language of Object.keys(uiMessages)) {
 }
 const showcaseMessages = JSON.parse(readFileSync(resolve(assetRoot, 'data/home_showcase_translations.json'), 'utf8'));
 const showcaseFields = {
-  hot_springs: ['name', 'spring_quality', 'highlights', 'day_trip'],
   festivals: ['name', 'date_display', 'shots', 'badge', 'highlights', 'reserved_seats', 'transit'],
 };
 for (const [group, fields] of Object.entries(showcaseFields)) {

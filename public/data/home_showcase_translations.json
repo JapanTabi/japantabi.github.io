@@ -1,67 +1,5 @@
 {
   "zh-TW": {
-    "hot_springs": {
-      "kusatsu": {
-        "name": "草津溫泉",
-        "spring_quality": "酸性泉・硫磺泉（PH值約 2.1 強酸性）",
-        "highlights": "白旗源泉與湯畑周邊煙霧繚繞，保留江戶時代以檜木板攪拌降溫的「揉湯」民俗表演，酸性泉質殺菌力極強。",
-        "day_trip": "大瀧乃湯、西之河原露天風呂、御座之湯"
-      },
-      "hakone": {
-        "name": "箱根溫泉鄉",
-        "spring_quality": "單純泉・氯化物泉・硫磺泉（箱根十七湯多元泉質）",
-        "highlights": "東京近郊首選溫泉鄉，自江戶時代即為名湯，擁有高達十七處泉源聚落，可一邊泡湯一邊遠眺富士山絕景。",
-        "day_trip": "箱根小涌園 Yunessun、天山湯治鄉、箱根湯寮"
-      },
-      "arima": {
-        "name": "有馬溫泉",
-        "spring_quality": "金泉（含鐵強鹽泉）與 銀泉（碳酸泉・氡泉）",
-        "highlights": "豐臣秀吉極度鍾愛的千年名湯，罕見同時擁有富含鐵質鹽分的紅褐色「金泉」與透明碳酸的「銀泉」。",
-        "day_trip": "金之湯（公共浴場）、銀之湯、太閣之湯"
-      },
-      "kinosaki": {
-        "name": "城崎溫泉",
-        "spring_quality": "食鹽泉・弱放射能泉（中性低張性泉）",
-        "highlights": "關西最具情調的溫泉街，住客穿著浴衣和木屐漫步於柳樹河畔，憑通行證暢泡「御所の湯」、「一の湯」等七大特色外湯。",
-        "day_trip": "城崎七大外湯（御所の湯、一の湯、鴻の湯、曼陀羅湯、地藏湯、柳湯、里の湯）"
-      },
-      "yufuin": {
-        "name": "由布院溫泉（湯布院）",
-        "spring_quality": "單純溫泉・弱鹼性泉",
-        "highlights": "九州女性人氣冠軍溫泉小鎮，擁有絕美金鱗湖晨霧與由布岳景致，沿途林立文青咖啡館、B-Speak 蛋糕與高質感獨立湯屋。",
-        "day_trip": "由布岳溫泉、夢想園露天風呂、下湯（金鱗湖畔混浴）"
-      },
-      "beppu": {
-        "name": "別府八湯",
-        "spring_quality": "含食鹽泉、碳酸氫鹽泉、硫磺泉（涵蓋世界10種泉質中的7種）",
-        "highlights": "溫泉湧出量全日本之冠，整個市區被溫泉白煙籠罩，擁有海地獄、血池地獄等奇景，竹瓦溫泉的熱砂浴更是一絕。",
-        "day_trip": "竹瓦溫泉（砂湯）、海地獄足湯、葫蘆溫泉（ひょうたん温泉）"
-      },
-      "gero": {
-        "name": "下呂溫泉",
-        "spring_quality": "鹼性單純泉（PH值 9.18 天使美肌湯）",
-        "highlights": "被譽為天下三大名泉的「美人湯」，泉質質地如同精華液般濃潤滑順，搭配飛驒川水岸風情與高檔飛驒牛懷石料理。",
-        "day_trip": "白鷺之湯、噴泉池（河原露天）、幸乃湯"
-      },
-      "noboribetsu": {
-        "name": "登別溫泉",
-        "spring_quality": "硫磺泉・食鹽泉・明礬泉（多達9種不同泉質）",
-        "highlights": "北海道最具代表性的溫泉之鄉，地獄谷噴氣孔滾沸震撼，多達九種相異泉質齊聚，被譽為溫泉的活地質博物館。",
-        "day_trip": "夢元佐木之湯、登別格蘭飯店日歸風呂"
-      },
-      "kurokawa": {
-        "name": "黑川溫泉",
-        "spring_quality": "弱酸性單純泉・含硫磺泉（三十間旅館各有專屬泉脈）",
-        "highlights": "深山秘境溫泉街的最高典範，全鎮景觀無招牌看板污染，購買一枚杉木「入湯手形」即可任選三家露天風呂泡湯。",
-        "day_trip": "持「入湯手形」可任選 3 處黑川旅館露天風呂（如山之宿新明館的洞窟風呂）"
-      },
-      "ginzan": {
-        "name": "銀山溫泉",
-        "spring_quality": "含食鹽・硫化氫泉（高溫弱酸性源泉）",
-        "highlights": "如同穿越回大正時代的浪漫溫泉街，多層木造瓦頂旅館沿銀山川兩岸排列，傍晚黃色瓦斯燈與冬日雪景如詩如畫。",
-        "day_trip": "白銀之湯（建築大師隈研吾設計）、しろがね湯、共同浴場"
-      }
-    },
     "festivals": {
       "nagaoka": {
         "name": "長岡祭大花火大會",
@@ -120,68 +58,6 @@
     }
   },
   "zh-CN": {
-    "hot_springs": {
-      "kusatsu": {
-        "name": "草津温泉",
-        "spring_quality": "酸性泉、硫黄泉（pH 约 2.1，强酸性）",
-        "highlights": "白旗源泉与汤畑周围蒸汽缭绕，保留江户时代用桧木板搅拌降温的“揉汤”表演，酸性泉水具有很强的杀菌性。",
-        "day_trip": "大泷乃汤、西之河原露天风吕、御座之汤"
-      },
-      "hakone": {
-        "name": "箱根温泉乡",
-        "spring_quality": "单纯泉、氯化物泉、硫黄泉（箱根十七汤的多样泉质）",
-        "highlights": "东京近郊的热门温泉乡，自江户时代便是名汤，拥有十七处泉源聚落，可体验泡汤与富士山美景。",
-        "day_trip": "箱根小涌园 Yunessun、天山汤治乡、箱根汤寮"
-      },
-      "arima": {
-        "name": "有马温泉",
-        "spring_quality": "金泉（含铁强盐泉）与银泉（碳酸泉、氡泉）",
-        "highlights": "丰臣秀吉钟爱的千年名汤，同时拥有富含铁与盐分的红褐色“金泉”，以及清澈的碳酸“银泉”。",
-        "day_trip": "金之汤（公共浴场）、银之汤、太阁之汤"
-      },
-      "kinosaki": {
-        "name": "城崎温泉",
-        "spring_quality": "食盐泉、弱放射能泉（中性低张性泉）",
-        "highlights": "身穿浴衣与木屐漫步柳树河畔，持通行证体验“御所之汤”“一之汤”等七座特色外汤，感受关西温泉街风情。",
-        "day_trip": "城崎七大外汤：御所之汤、一之汤、鸿之汤、曼陀罗汤、地藏汤、柳汤、里之汤"
-      },
-      "yufuin": {
-        "name": "由布院温泉（汤布院）",
-        "spring_quality": "单纯温泉、弱碱性泉",
-        "highlights": "深受女性游客喜爱的九州温泉小镇，有金鳞湖晨雾与由布岳美景，沿途分布咖啡馆、B-Speak 蛋糕店和精致独立汤屋。",
-        "day_trip": "由布岳温泉、梦想园露天风吕、下汤（金鳞湖畔混浴）"
-      },
-      "beppu": {
-        "name": "别府八汤",
-        "spring_quality": "食盐泉、碳酸氢盐泉、硫黄泉（涵盖世界十种泉质中的七种）",
-        "highlights": "温泉涌出量居日本首位，市区白雾缭绕，有海地狱、血池地狱等奇景，竹瓦温泉的热砂浴尤其独特。",
-        "day_trip": "竹瓦温泉（砂汤）、海地狱足汤、葫芦温泉"
-      },
-      "gero": {
-        "name": "下吕温泉",
-        "spring_quality": "碱性单纯泉（pH 9.18，有“美肌汤”之称）",
-        "highlights": "被誉为日本三大名泉之一的“美人汤”，泉水如精华液般柔滑，搭配飞驒川河岸风景与飞驒牛怀石料理。",
-        "day_trip": "白鹭之汤、喷泉池（河岸露天池）、幸乃汤"
-      },
-      "noboribetsu": {
-        "name": "登别温泉",
-        "spring_quality": "硫黄泉、食盐泉、明矾泉（多达九种不同泉质）",
-        "highlights": "北海道代表性温泉乡，地狱谷喷气孔蒸腾，多达九种泉质汇集，宛如活的温泉地质博物馆。",
-        "day_trip": "梦元佐木之汤、登别格兰酒店日归温泉"
-      },
-      "kurokawa": {
-        "name": "黑川温泉",
-        "spring_quality": "弱酸性单纯泉、含硫黄泉（约三十家旅馆各有泉脉）",
-        "highlights": "深山中的和风温泉街，镇上景观不受招牌广告干扰。购买杉木“入汤手形”，即可任选三家露天风吕体验。",
-        "day_trip": "持“入汤手形”任选三处旅馆露天风吕，如山之宿新明馆洞窟风吕"
-      },
-      "ginzan": {
-        "name": "银山温泉",
-        "spring_quality": "含食盐、硫化氢泉（高温弱酸性源泉）",
-        "highlights": "仿佛回到大正时代的浪漫温泉街，多层木造瓦顶旅馆沿银山川两岸而立，黄昏煤气灯与冬日雪景如诗如画。",
-        "day_trip": "白银之汤（隈研吾设计）、しろがね汤及公共浴场"
-      }
-    },
     "festivals": {
       "nagaoka": {
         "name": "长冈祭大花火大会",
@@ -240,68 +116,6 @@
     }
   },
   "en": {
-    "hot_springs": {
-      "kusatsu": {
-        "name": "Kusatsu Onsen",
-        "spring_quality": "Acidic and sulfur springs (strongly acidic, pH approx. 2.1)",
-        "highlights": "Steam rises around the Shirahata spring and Yubatake. Traditional yumomi performances use cypress boards to cool the strongly acidic, antibacterial waters, continuing a custom from the Edo period.",
-        "day_trip": "Ōtaki no Yu, Sainokawara Open-Air Bath and Gozanoyu"
-      },
-      "hakone": {
-        "name": "Hakone Onsen",
-        "spring_quality": "Simple, chloride and sulfur springs across Hakone’s 17 hot spring areas",
-        "highlights": "A favorite hot spring getaway near Tokyo since the Edo period, Hakone has 17 hot spring communities and opportunities to enjoy baths with views of Mount Fuji.",
-        "day_trip": "Hakone Kowakien Yunessun, Tenzan Tōjikyō and Hakone Yuryō"
-      },
-      "arima": {
-        "name": "Arima Onsen",
-        "spring_quality": "Kinsen: iron-rich saline water; Ginsen: carbonated and radon springs",
-        "highlights": "This ancient hot spring, beloved by Toyotomi Hideyoshi, offers both reddish-brown, iron-rich saline Kinsen and clear, carbonated Ginsen waters.",
-        "day_trip": "Kin no Yu public bath, Gin no Yu and Taikō no Yu"
-      },
-      "kinosaki": {
-        "name": "Kinosaki Onsen",
-        "spring_quality": "Saline and mildly radioactive springs (neutral, hypotonic waters)",
-        "highlights": "Stroll along the willow-lined river in a yukata and wooden geta. A bath pass opens the town’s seven distinctive public baths, including Goshono-yu and Ichino-yu.",
-        "day_trip": "The seven public baths: Goshono-yu, Ichino-yu, Kōno-yu, Mandara-yu, Jizō-yu, Yanagi-yu and Satono-yu"
-      },
-      "yufuin": {
-        "name": "Yufuin Onsen",
-        "spring_quality": "Simple, mildly alkaline hot springs",
-        "highlights": "A Kyushu hot spring town especially popular with women, known for morning mist on Lake Kinrin and Mount Yufu views, with cafés, B-Speak cakes and refined private baths along the way.",
-        "day_trip": "Yufudake Onsen, Musōen open-air baths and Shitanyu mixed bathing by Lake Kinrin"
-      },
-      "beppu": {
-        "name": "Beppu’s Eight Hot Springs",
-        "spring_quality": "Saline, bicarbonate and sulfur springs (seven of the world’s ten spring types)",
-        "highlights": "Japan’s leading hot spring area by water output, Beppu is veiled in steam. Explore the striking Umi Jigoku and Chinoike Jigoku pools, then try Takegawara Onsen’s distinctive hot sand bath.",
-        "day_trip": "Takegawara Onsen sand bath, Umi Jigoku footbath and Hyōtan Onsen"
-      },
-      "gero": {
-        "name": "Gero Onsen",
-        "spring_quality": "Alkaline simple spring (pH 9.18), known as a beauty bath",
-        "highlights": "One of Japan’s three celebrated hot springs, Gero is known for silky “beauty bath” waters, scenery along the Hida River and fine Hida beef kaiseki dining.",
-        "day_trip": "Shirasagi no Yu, riverside Funsenchi and Sachi no Yu"
-      },
-      "noboribetsu": {
-        "name": "Noboribetsu Onsen",
-        "spring_quality": "Sulfur, saline and alum springs, with up to nine water types",
-        "highlights": "One of Hokkaido’s signature hot spring towns, with steaming volcanic vents in Jigokudani and up to nine spring types: a living geological museum of hot springs.",
-        "day_trip": "Yumoto Sagiriyu and day-use baths at Noboribetsu Grand Hotel"
-      },
-      "kurokawa": {
-        "name": "Kurokawa Onsen",
-        "spring_quality": "Mildly acidic simple and sulfur springs; around 30 inns have their own sources",
-        "highlights": "A secluded mountain hot spring town with a harmonious streetscape free of intrusive signage. A cedar nyūtō tegata pass lets you choose three open-air baths.",
-        "day_trip": "Use a nyūtō tegata pass for three ryokan open-air baths, such as Shinmeikan’s cave bath"
-      },
-      "ginzan": {
-        "name": "Ginzan Onsen",
-        "spring_quality": "Saline and hydrogen sulfide springs (hot, mildly acidic sources)",
-        "highlights": "Step into Taishō-era romance: multistory wooden inns with tiled roofs line the Ginzan River, where warm gas lamps at dusk and winter snow create a picturesque scene.",
-        "day_trip": "Shirogane-yu, designed by Kengo Kuma, and public baths"
-      }
-    },
     "festivals": {
       "nagaoka": {
         "name": "Nagaoka Festival Grand Fireworks",
@@ -360,68 +174,6 @@
     }
   },
   "ja": {
-    "hot_springs": {
-      "kusatsu": {
-        "name": "草津温泉",
-        "spring_quality": "酸性泉・硫黄泉（pH約2.1の強酸性）",
-        "highlights": "白旗源泉や湯畑には湯けむりが立ちのぼります。檜の板で湯をかき混ぜて冷ます江戸時代からの「湯もみ」が伝わり、強酸性の湯は高い殺菌性を持ちます。",
-        "day_trip": "大滝乃湯・西の河原露天風呂・御座之湯"
-      },
-      "hakone": {
-        "name": "箱根温泉",
-        "spring_quality": "単純泉・塩化物泉・硫黄泉（箱根十七湯の多彩な泉質）",
-        "highlights": "江戸時代から名湯として親しまれてきた東京近郊の温泉地。十七の温泉郷があり、富士山の絶景と温泉を楽しめます。",
-        "day_trip": "箱根小涌園ユネッサン・天山湯治郷・箱根湯寮"
-      },
-      "arima": {
-        "name": "有馬温泉",
-        "spring_quality": "金泉（含鉄強塩泉）・銀泉（炭酸泉・ラドン泉）",
-        "highlights": "豊臣秀吉が愛した歴史ある名湯。鉄分と塩分を含む赤褐色の「金泉」と、透明な炭酸泉の「銀泉」を楽しめます。",
-        "day_trip": "金の湯・銀の湯・太閤の湯"
-      },
-      "kinosaki": {
-        "name": "城崎温泉",
-        "spring_quality": "食塩泉・弱放射能泉（中性低張性泉）",
-        "highlights": "浴衣と下駄で柳並木の川沿いを散策。入浴パスで御所の湯や一の湯など、個性豊かな七つの外湯を巡る温泉街です。",
-        "day_trip": "七つの外湯：御所の湯・一の湯・鴻の湯・まんだら湯・地蔵湯・柳湯・さとの湯"
-      },
-      "yufuin": {
-        "name": "由布院温泉（湯布院）",
-        "spring_quality": "単純温泉・弱アルカリ性泉",
-        "highlights": "女性にも人気の九州の温泉地。金鱗湖の朝霧や由布岳の景色を楽しめ、カフェ、B-speakのケーキ、上質な貸切風呂が揃います。",
-        "day_trip": "由布岳温泉・夢想園の露天風呂・下ん湯（金鱗湖畔の混浴）"
-      },
-      "beppu": {
-        "name": "別府八湯",
-        "spring_quality": "食塩泉・炭酸水素塩泉・硫黄泉（世界の10種の泉質のうち7種）",
-        "highlights": "日本一の温泉湧出量を誇り、街には湯けむりが漂います。海地獄や血の池地獄の景観に加え、竹瓦温泉の砂湯も名物です。",
-        "day_trip": "竹瓦温泉の砂湯・海地獄の足湯・ひょうたん温泉"
-      },
-      "gero": {
-        "name": "下呂温泉",
-        "spring_quality": "アルカリ性単純泉（pH9.18の美肌の湯）",
-        "highlights": "日本三名泉の一つとされる「美人の湯」。美容液のようになめらかな湯と、飛騨川の景観、飛騨牛の会席料理を楽しめます。",
-        "day_trip": "白鷺の湯・河原の噴泉池・幸乃湯"
-      },
-      "noboribetsu": {
-        "name": "登別温泉",
-        "spring_quality": "硫黄泉・食塩泉・明礬泉（最大9種類の泉質）",
-        "highlights": "北海道を代表する温泉地。地獄谷の噴気孔から湯けむりが上がり、最大九種類の泉質が集まる「生きた温泉地質博物館」です。",
-        "day_trip": "夢元さぎり湯・登別グランドホテルの日帰り入浴"
-      },
-      "kurokawa": {
-        "name": "黒川温泉",
-        "spring_quality": "弱酸性単純泉・含硫黄泉（約30軒の旅館が独自の源泉を持つ）",
-        "highlights": "深山に佇む温泉街は、派手な看板のない統一感ある景観が魅力。杉の「入湯手形」で、好きな露天風呂を三か所巡れます。",
-        "day_trip": "入湯手形で旅館の露天風呂を三か所選択（山の宿新明館の洞窟風呂など）"
-      },
-      "ginzan": {
-        "name": "銀山温泉",
-        "spring_quality": "含食塩・硫化水素泉（高温の弱酸性源泉）",
-        "highlights": "大正時代の浪漫を感じる温泉街。銀山川沿いに瓦屋根の木造旅館が並び、夕暮れのガス灯と冬の雪景色が幻想的です。",
-        "day_trip": "隈研吾設計のしろがね湯などの共同浴場"
-      }
-    },
     "festivals": {
       "nagaoka": {
         "name": "長岡まつり大花火大会",
@@ -480,68 +232,6 @@
     }
   },
   "ko": {
-    "hot_springs": {
-      "kusatsu": {
-        "name": "구사쓰 온천",
-        "spring_quality": "산성천·유황천 (pH 약 2.1의 강산성)",
-        "highlights": "시라하타 원천과 유바타케 주변에 수증기가 피어오릅니다. 에도 시대부터 전해진 유모미 공연에서는 편백나무 판으로 항균성이 강한 산성 온천수를 저어 식힙니다.",
-        "day_trip": "오타키노유·사이노카와라 노천탕·고자노유"
-      },
-      "hakone": {
-        "name": "하코네 온천",
-        "spring_quality": "단순천·염화물천·유황천 (하코네 17개 온천 지역의 다양한 수질)",
-        "highlights": "에도 시대부터 사랑받은 도쿄 근교 온천지로 17개 온천 마을이 있습니다. 온천과 함께 후지산의 아름다운 전망을 즐길 수 있습니다.",
-        "day_trip": "하코네 고와키엔 유넷산·덴잔 도지쿄·하코네 유료"
-      },
-      "arima": {
-        "name": "아리마 온천",
-        "spring_quality": "금천: 철분이 풍부한 강염천 / 은천: 탄산천·라돈천",
-        "highlights": "도요토미 히데요시가 사랑한 오랜 온천지입니다. 철분과 염분이 풍부한 적갈색 금천과 투명한 탄산 은천을 함께 즐길 수 있습니다.",
-        "day_trip": "공중탕 킨노유·긴노유·다이코노유"
-      },
-      "kinosaki": {
-        "name": "기노사키 온천",
-        "spring_quality": "식염천·약방사능천 (중성 저장성 온천)",
-        "highlights": "유카타와 나막신 차림으로 버드나무가 늘어선 강변을 거닐어 보세요. 입욕 패스로 고쇼노유와 이치노유 등 개성 있는 7개 공중탕을 둘러볼 수 있습니다.",
-        "day_trip": "7개 공중탕: 고쇼노유·이치노유·고노유·만다라유·지조유·야나기유·사토노유"
-      },
-      "yufuin": {
-        "name": "유후인 온천",
-        "spring_quality": "단순온천·약알칼리성 온천",
-        "highlights": "여성 여행자에게 특히 인기 있는 규슈 온천 마을입니다. 긴린코의 아침 안개와 유후다케 전망, 카페와 B-speak 케이크, 품격 있는 프라이빗 탕을 즐겨 보세요.",
-        "day_trip": "유후다케 온천·무소엔 노천탕·긴린코 호반 혼욕탕 시탄유"
-      },
-      "beppu": {
-        "name": "벳푸 8대 온천",
-        "spring_quality": "식염천·탄산수소염천·유황천 (세계 10가지 수질 중 7가지)",
-        "highlights": "일본 최대의 온천 용출량을 자랑하며 시내에 수증기가 피어오릅니다. 우미지옥과 치노이케지옥의 독특한 풍경, 다케가와라 온천의 뜨거운 모래찜질이 명물입니다.",
-        "day_trip": "다케가와라 온천 모래찜질·우미지옥 족욕·효탄 온천"
-      },
-      "gero": {
-        "name": "게로 온천",
-        "spring_quality": "알칼리성 단순천 (pH 9.18, 미인탕으로 유명)",
-        "highlights": "일본 3대 명천 중 하나로 꼽히는 미인탕입니다. 에센스처럼 매끄러운 온천수와 히다강 풍경, 고급 히다규 가이세키 요리를 즐겨 보세요.",
-        "day_trip": "시라사기노유·강변 분센치·사치노유"
-      },
-      "noboribetsu": {
-        "name": "노보리베쓰 온천",
-        "spring_quality": "유황천·식염천·명반천 등 최대 9가지 수질",
-        "highlights": "홋카이도를 대표하는 온천지입니다. 지고쿠다니 분기공의 뜨거운 수증기와 최대 9가지 수질이 어우러져 살아 있는 온천 지질 박물관으로 불립니다.",
-        "day_trip": "유모토 사기리유·노보리베쓰 그랜드 호텔 당일 입욕"
-      },
-      "kurokawa": {
-        "name": "구로카와 온천",
-        "spring_quality": "약산성 단순천·함유황천 (약 30개 료칸의 독자 원천)",
-        "highlights": "깊은 산속의 온천 마을로 화려한 광고판 없이 조화로운 풍경을 유지합니다. 삼나무 입욕 패스 뉴토테가타를 구입하면 노천탕 3곳을 선택할 수 있습니다.",
-        "day_trip": "입욕 패스로 료칸 노천탕 3곳 선택 (신메이칸 동굴탕 등)"
-      },
-      "ginzan": {
-        "name": "긴잔 온천",
-        "spring_quality": "식염·황화수소 함유 온천 (고온의 약산성 원천)",
-        "highlights": "다이쇼 시대로 돌아간 듯 낭만적인 온천 거리입니다. 긴잔강 양쪽으로 기와지붕의 다층 목조 료칸이 늘어서고, 저녁 가스등과 겨울 설경이 어우러집니다.",
-        "day_trip": "구마 겐고가 설계한 시로가네유 등 공중탕"
-      }
-    },
     "festivals": {
       "nagaoka": {
         "name": "나가오카 축제 대불꽃놀이",
@@ -600,68 +290,6 @@
     }
   },
   "th": {
-    "hot_springs": {
-      "kusatsu": {
-        "name": "คุซัตสึออนเซ็น",
-        "spring_quality": "น้ำแร่กรดและกำมะถัน (กรดจัด pH ประมาณ 2.1)",
-        "highlights": "ไอน้ำลอยรอบต้นน้ำชิราฮาตะและยูบาตาเกะ มีการแสดงยูโมมิที่สืบจากยุคเอโดะ ใช้แผ่นไม้ฮิโนกิกวนน้ำกรดจัดที่มีฤทธิ์ฆ่าเชื้อเพื่อลดอุณหภูมิ",
-        "day_trip": "โอทาคิโนะยุ บ่อกลางแจ้งไซโนะคาวาระ และโกซาโนะยุ"
-      },
-      "hakone": {
-        "name": "ฮาโกเนะออนเซ็น",
-        "spring_quality": "น้ำแร่ธรรมดา คลอไรด์ และกำมะถัน ในย่านออนเซ็น 17 แห่งของฮาโกเนะ",
-        "highlights": "แหล่งออนเซ็นยอดนิยมใกล้โตเกียวที่มีชื่อเสียงตั้งแต่ยุคเอโดะ ประกอบด้วยชุมชนออนเซ็น 17 แห่ง พร้อมโอกาสแช่น้ำชมวิวภูเขาไฟฟูจิ",
-        "day_trip": "ฮาโกเนะโควาคิเอ็นยูเนสซัน เท็นซันโทจิเกียว และฮาโกเนะยูเรียว"
-      },
-      "arima": {
-        "name": "อาริมะออนเซ็น",
-        "spring_quality": "คินเซ็น: น้ำเกลือเข้มข้นที่มีธาตุเหล็ก / กินเซ็น: น้ำแร่คาร์บอเนตและเรดอน",
-        "highlights": "ออนเซ็นเก่าแก่ที่โทโยโทมิ ฮิเดโยชิชื่นชอบ มีทั้งคินเซ็นสีน้ำตาลแดงที่อุดมด้วยเหล็กและเกลือ และกินเซ็นคาร์บอเนตใส",
-        "day_trip": "คินโนะยุ (บ่อสาธารณะ) กินโนะยุ และไทโคโนะยุ"
-      },
-      "kinosaki": {
-        "name": "คิโนซากิออนเซ็น",
-        "spring_quality": "น้ำแร่เกลือและกัมมันตรังสีอ่อน (น้ำเป็นกลาง ความเข้มข้นต่ำ)",
-        "highlights": "เดินริมแม่น้ำที่เรียงรายด้วยต้นหลิวในชุดยูกาตะและเกี๊ยะไม้ ใช้บัตรผ่านแช่บ่อสาธารณะเจ็ดแห่ง เช่น โกโชโนะยุและอิจิโนะยุ",
-        "day_trip": "บ่อสาธารณะทั้งเจ็ด: Goshono-yu, Ichino-yu, Kōno-yu, Mandara-yu, Jizō-yu, Yanagi-yu และ Satono-yu"
-      },
-      "yufuin": {
-        "name": "ยูฟุอินออนเซ็น",
-        "spring_quality": "น้ำแร่ธรรมดาและด่างอ่อน",
-        "highlights": "เมืองออนเซ็นในคิวชูที่ได้รับความนิยมในหมู่นักท่องเที่ยวหญิง ชมหมอกเช้าที่ทะเลสาบคินรินและภูเขายุฟุ พร้อมคาเฟ่ เค้ก B-Speak และบ่อส่วนตัวบรรยากาศดี",
-        "day_trip": "ยุฟุดาเกะออนเซ็น บ่อกลางแจ้งมุโซเอ็น และชิตันยุแบบแช่รวมริมทะเลสาบคินริน"
-      },
-      "beppu": {
-        "name": "ออนเซ็นทั้งแปดแห่งเบปปุ",
-        "spring_quality": "น้ำแร่เกลือ ไบคาร์บอเนต และกำมะถัน (มีเจ็ดในสิบประเภทน้ำแร่ของโลก)",
-        "highlights": "เบปปุมีปริมาณน้ำพุร้อนสูงที่สุดในญี่ปุ่น เมืองปกคลุมด้วยไอน้ำ ชมบ่ออุมิจิโกกุและชิโนอิเกะจิโกกุ แล้วลองอาบทรายร้อนอันโดดเด่นที่ทาเคงาวาระออนเซ็น",
-        "day_trip": "อาบทรายทาเคงาวาระออนเซ็น บ่อแช่เท้าอุมิจิโกกุ และเฮียวตันออนเซ็น"
-      },
-      "gero": {
-        "name": "เกโระออนเซ็น",
-        "spring_quality": "น้ำแร่ธรรมดาชนิดด่าง pH 9.18 ขึ้นชื่อว่าเป็นน้ำแร่เพื่อผิวสวย",
-        "highlights": "หนึ่งในสามออนเซ็นชื่อดังของญี่ปุ่น มีน้ำแร่เพื่อผิวสวยที่ลื่นนุ่มราวเซรั่ม พร้อมวิวแม่น้ำฮิดะและอาหารไคเซกิเนื้อฮิดะชั้นดี",
-        "day_trip": "ชิราซางิโนะยุ ฟุนเซ็นจิริมแม่น้ำ และซาจิโนะยุ"
-      },
-      "noboribetsu": {
-        "name": "โนโบริเบ็ตสึออนเซ็น",
-        "spring_quality": "น้ำแร่กำมะถัน เกลือ และสารส้ม รวมมากถึงเก้าประเภท",
-        "highlights": "ออนเซ็นตัวแทนของฮอกไกโด มีปล่องไอน้ำร้อนในจิโกกุดานิและน้ำแร่ถึงเก้าประเภท ราวกับพิพิธภัณฑ์ธรณีวิทยาออนเซ็นที่มีชีวิต",
-        "day_trip": "ยูโมโตะซางิริยุ และออนเซ็นแบบใช้บริการรายวันที่โรงแรมโนโบริเบ็ตสึแกรนด์"
-      },
-      "kurokawa": {
-        "name": "คุโรคาวะออนเซ็น",
-        "spring_quality": "น้ำแร่ธรรมดากรดอ่อนและกำมะถัน เรียวกังราว 30 แห่งมีต้นน้ำของตนเอง",
-        "highlights": "เมืองออนเซ็นสงบกลางภูเขาที่ไม่มีป้ายโฆษณารบกวนทิวทัศน์ ซื้อบัตรไม้นิวโตเทงาตะเพื่อเลือกแช่บ่อกลางแจ้งสามแห่ง",
-        "day_trip": "ใช้บัตรนิวโตเทงาตะเลือกบ่อเรียวกังสามแห่ง เช่น บ่อถ้ำของชินเมคัง"
-      },
-      "ginzan": {
-        "name": "กินซังออนเซ็น",
-        "spring_quality": "น้ำแร่เกลือและไฮโดรเจนซัลไฟด์ (ต้นน้ำร้อนจัด กรดอ่อน)",
-        "highlights": "เมืองออนเซ็นโรแมนติกราวย้อนสู่ยุคไทโช เรียวกังไม้หลายชั้นหลังคากระเบื้องเรียงริมแม่น้ำกินซัง แสงตะเกียงแก๊สยามเย็นและหิมะฤดูหนาวงดงามราวภาพวาด",
-        "day_trip": "ชิโรกาเนะยุ ออกแบบโดยเค็งโงะ คูมะ และบ่อสาธารณะ"
-      }
-    },
     "festivals": {
       "nagaoka": {
         "name": "เทศกาลดอกไม้ไฟนางาโอกะ",
@@ -720,68 +348,6 @@
     }
   },
   "vi": {
-    "hot_springs": {
-      "kusatsu": {
-        "name": "Kusatsu Onsen",
-        "spring_quality": "Suối axit và lưu huỳnh (axit mạnh, pH khoảng 2,1)",
-        "highlights": "Hơi nước bao quanh nguồn Shirahata và Yubatake. Màn biểu diễn yumomi từ thời Edo dùng ván bách khuấy làm nguội nước suối axit mạnh có tính kháng khuẩn.",
-        "day_trip": "Ōtaki no Yu, bồn ngoài trời Sainokawara và Gozanoyu"
-      },
-      "hakone": {
-        "name": "Hakone Onsen",
-        "spring_quality": "Suối đơn thuần, clorua và lưu huỳnh tại 17 khu onsen Hakone",
-        "highlights": "Điểm nghỉ onsen nổi tiếng gần Tokyo từ thời Edo, với 17 khu suối khoáng và trải nghiệm tắm ngắm núi Phú Sĩ.",
-        "day_trip": "Hakone Kowakien Yunessun, Tenzan Tōjikyō và Hakone Yuryō"
-      },
-      "arima": {
-        "name": "Arima Onsen",
-        "spring_quality": "Kinsen: nước mặn giàu sắt; Ginsen: suối cacbonat và radon",
-        "highlights": "Onsen lâu đời được Toyotomi Hideyoshi yêu thích, có cả Kinsen nâu đỏ giàu sắt và muối lẫn Ginsen cacbonat trong suốt.",
-        "day_trip": "Nhà tắm công cộng Kin no Yu, Gin no Yu và Taikō no Yu"
-      },
-      "kinosaki": {
-        "name": "Kinosaki Onsen",
-        "spring_quality": "Suối muối và phóng xạ nhẹ (nước trung tính, nhược trương)",
-        "highlights": "Mặc yukata và guốc geta dạo bờ sông rợp liễu. Vé tắm cho phép trải nghiệm bảy nhà tắm công cộng, gồm Goshono-yu và Ichino-yu.",
-        "day_trip": "Bảy nhà tắm: Goshono-yu, Ichino-yu, Kōno-yu, Mandara-yu, Jizō-yu, Yanagi-yu và Satono-yu"
-      },
-      "yufuin": {
-        "name": "Yufuin Onsen",
-        "spring_quality": "Suối khoáng đơn thuần, kiềm nhẹ",
-        "highlights": "Thị trấn onsen Kyushu đặc biệt được du khách nữ yêu thích, với sương sớm hồ Kinrin, cảnh núi Yufu, quán cà phê, bánh B-Speak và phòng tắm riêng tinh tế.",
-        "day_trip": "Yufudake Onsen, bồn ngoài trời Musōen và Shitanyu tắm chung bên hồ Kinrin"
-      },
-      "beppu": {
-        "name": "Tám suối khoáng Beppu",
-        "spring_quality": "Suối muối, bicacbonat và lưu huỳnh (bảy trong mười loại nước khoáng trên thế giới)",
-        "highlights": "Có lưu lượng suối khoáng lớn nhất Nhật Bản, Beppu phủ đầy hơi nước, nổi bật với Umi Jigoku, Chinoike Jigoku và trải nghiệm tắm cát nóng tại Takegawara Onsen.",
-        "day_trip": "Tắm cát Takegawara Onsen, ngâm chân Umi Jigoku và Hyōtan Onsen"
-      },
-      "gero": {
-        "name": "Gero Onsen",
-        "spring_quality": "Suối đơn thuần kiềm (pH 9,18), nổi tiếng là nước tắm đẹp da",
-        "highlights": "Một trong ba suối khoáng nổi tiếng Nhật Bản, Gero có nước “mỹ nhân thang” mượt như tinh chất, cảnh sông Hida và ẩm thực kaiseki bò Hida cao cấp.",
-        "day_trip": "Shirasagi no Yu, Funsenchi ven sông và Sachi no Yu"
-      },
-      "noboribetsu": {
-        "name": "Noboribetsu Onsen",
-        "spring_quality": "Suối lưu huỳnh, muối và phèn, với tới chín loại nước khoáng",
-        "highlights": "Thị trấn onsen tiêu biểu của Hokkaido, với các lỗ phun hơi ở Jigokudani và tới chín loại nước khoáng, như một bảo tàng địa chất suối nóng sống động.",
-        "day_trip": "Yumoto Sagiriyu và tắm trong ngày tại Noboribetsu Grand Hotel"
-      },
-      "kurokawa": {
-        "name": "Kurokawa Onsen",
-        "spring_quality": "Suối đơn thuần axit nhẹ và lưu huỳnh; khoảng 30 ryokan có nguồn riêng",
-        "highlights": "Thị trấn onsen yên bình giữa núi, giữ cảnh quan hài hòa không bị biển quảng cáo che lấp. Thẻ gỗ tuyết tùng nyūtō tegata cho phép chọn ba bồn tắm ngoài trời.",
-        "day_trip": "Dùng thẻ nyūtō tegata chọn ba bồn ngoài trời của ryokan, như bồn hang động Shinmeikan"
-      },
-      "ginzan": {
-        "name": "Ginzan Onsen",
-        "spring_quality": "Suối chứa muối và hydro sunfua (nguồn nhiệt cao, axit nhẹ)",
-        "highlights": "Thị trấn onsen lãng mạn như thời Taishō, với ryokan gỗ nhiều tầng mái ngói dọc sông Ginzan, đèn gas ấm lúc chạng vạng và tuyết mùa đông đẹp như tranh.",
-        "day_trip": "Shirogane-yu do Kengo Kuma thiết kế và các nhà tắm công cộng"
-      }
-    },
     "festivals": {
       "nagaoka": {
         "name": "Đại hội pháo hoa lễ hội Nagaoka",
@@ -840,68 +406,6 @@
     }
   },
   "hi": {
-    "hot_springs": {
-      "kusatsu": {
-        "name": "कुसात्सु ऑनसेन",
-        "spring_quality": "अम्लीय और सल्फ़र युक्त झरने (तेज़ अम्लीय, pH लगभग 2.1)",
-        "highlights": "शिराहाता स्रोत और युबाताके के आसपास भाप उठती है। एदो काल से चली आ रही युमोमी प्रस्तुति में सरू की तख्तियों से तेज़ अम्लीय, जीवाणुरोधी पानी को हिलाकर ठंडा किया जाता है।",
-        "day_trip": "ओताकि नो यु, साइनोकावारा खुला स्नान और गोज़ानोयु"
-      },
-      "hakone": {
-        "name": "हाकोने ऑनसेन",
-        "spring_quality": "हाकोने के 17 गर्म झरना क्षेत्रों में साधारण, क्लोराइड और सल्फ़र युक्त जल",
-        "highlights": "एदो काल से लोकप्रिय टोक्यो के पास का यह गर्म झरना क्षेत्र 17 ऑनसेन समुदायों और फ़ूजी पर्वत के दृश्यों वाले स्नान अनुभवों के लिए प्रसिद्ध है।",
-        "day_trip": "हाकोने कोवाकिएन युनेस्सुन, तेनज़ान तोजिक्यो और हाकोने युर्यो"
-      },
-      "arima": {
-        "name": "अरिमा ऑनसेन",
-        "spring_quality": "किन्सेन: लौह युक्त खारा जल; गिन्सेन: कार्बोनेट और रेडॉन युक्त झरने",
-        "highlights": "तोयोतोमी हिदेयोशी का प्रिय यह प्राचीन झरना लाल-भूरे लौह और नमक युक्त किन्सेन तथा पारदर्शी कार्बोनेट युक्त गिन्सेन दोनों प्रदान करता है।",
-        "day_trip": "किन नो यु सार्वजनिक स्नान, गिन नो यु और ताइको नो यु"
-      },
-      "kinosaki": {
-        "name": "किनोसाकी ऑनसेन",
-        "spring_quality": "खारे और हल्के रेडियोधर्मी झरने (तटस्थ, हाइपोटोनिक जल)",
-        "highlights": "युकाता और लकड़ी के गेता पहनकर विलो वृक्षों वाले नदी तट पर टहलें। स्नान पास से गोशोनो-यु और इचिनो-यु सहित सात विशिष्ट सार्वजनिक स्नानगृहों का आनंद लें।",
-        "day_trip": "सात सार्वजनिक स्नान: Goshono-yu, Ichino-yu, Kōno-yu, Mandara-yu, Jizō-yu, Yanagi-yu और Satono-yu"
-      },
-      "yufuin": {
-        "name": "युफुइन ऑनसेन",
-        "spring_quality": "साधारण, हल्के क्षारीय गर्म झरने",
-        "highlights": "महिला यात्रियों में विशेष रूप से लोकप्रिय क्यूशू का यह ऑनसेन नगर किनरिन झील की सुबह की धुंध, युफु पर्वत, कैफ़े, B-Speak केक और सुरुचिपूर्ण निजी स्नान के लिए जाना जाता है।",
-        "day_trip": "युफुदाके ऑनसेन, मुसोएन के खुले स्नान और किनरिन झील के पास शितान्यु मिश्रित स्नान"
-      },
-      "beppu": {
-        "name": "बेप्पु के आठ गर्म झरने",
-        "spring_quality": "खारे, बाइकार्बोनेट और सल्फ़र युक्त झरने (विश्व के दस प्रकारों में से सात)",
-        "highlights": "जापान में गर्म पानी के सर्वाधिक प्रवाह वाला बेप्पु भाप से ढका रहता है। उमी जिगोकु और चिनोइके जिगोकु के अनोखे कुंड देखें और ताकेगावारा ऑनसेन का गर्म रेत स्नान आज़माएँ।",
-        "day_trip": "ताकेगावारा ऑनसेन रेत स्नान, उमी जिगोकु पैरों का स्नान और ह्योतान ऑनसेन"
-      },
-      "gero": {
-        "name": "गेरो ऑनसेन",
-        "spring_quality": "क्षारीय साधारण झरना (pH 9.18), सौंदर्य स्नान के रूप में प्रसिद्ध",
-        "highlights": "जापान के तीन प्रसिद्ध गर्म झरनों में शामिल गेरो अपने रेशमी सौंदर्य-स्नान जल, हिदा नदी के दृश्यों और उम्दा हिदा बीफ़ काइसेकी भोजन के लिए जाना जाता है।",
-        "day_trip": "शिरासागि नो यु, नदी किनारे फुनसेनची और साची नो यु"
-      },
-      "noboribetsu": {
-        "name": "नोबोरिबेत्सु ऑनसेन",
-        "spring_quality": "सल्फ़र, खारे और फिटकरी युक्त झरने, कुल नौ प्रकार तक",
-        "highlights": "होक्काइदो का प्रमुख ऑनसेन नगर, जहाँ जिगोकुदानी के ज्वालामुखीय छिद्रों से भाप उठती है। नौ प्रकार तक के झरने इसे गर्म झरनों का जीवंत भूवैज्ञानिक संग्रहालय बनाते हैं।",
-        "day_trip": "युमोतो सागिरियु और नोबोरिबेत्सु ग्रैंड होटल के दिन के स्नान"
-      },
-      "kurokawa": {
-        "name": "कुरोकावा ऑनसेन",
-        "spring_quality": "हल्के अम्लीय साधारण और सल्फ़र युक्त झरने; लगभग 30 सरायों के अपने स्रोत",
-        "highlights": "पहाड़ों में बसा शांत ऑनसेन नगर, जिसकी सड़कों पर भड़कीले विज्ञापन नहीं हैं। देवदार का न्यूतो तेगाता पास लेकर अपनी पसंद के तीन खुले स्नान चुन सकते हैं।",
-        "day_trip": "न्यूतो तेगाता से तीन रयोकान के खुले स्नान चुनें, जैसे शिनमेइकान का गुफा स्नान"
-      },
-      "ginzan": {
-        "name": "गिनज़ान ऑनसेन",
-        "spring_quality": "खारे और हाइड्रोजन सल्फ़ाइड युक्त झरने (गर्म, हल्के अम्लीय स्रोत)",
-        "highlights": "ताइशो काल का रोमांस महसूस करें: गिनज़ान नदी के किनारे टाइल वाली छतों की बहुमंज़िला लकड़ी की सरायें, शाम के गैस लैम्प और सर्दियों की बर्फ़ एक सुंदर दृश्य रचते हैं।",
-        "day_trip": "केन्गो कुमा द्वारा डिज़ाइन किया गया शिरोगाने-यु और सार्वजनिक स्नानगृह"
-      }
-    },
     "festivals": {
       "nagaoka": {
         "name": "नागाओका महोत्सव की भव्य आतिशबाज़ी",
@@ -960,68 +464,6 @@
     }
   },
   "es": {
-    "hot_springs": {
-      "kusatsu": {
-        "name": "Kusatsu Onsen",
-        "spring_quality": "Aguas ácidas y sulfurosas (acidez elevada, pH aprox. 2,1)",
-        "highlights": "El vapor envuelve el manantial Shirahata y Yubatake. La tradición yumomi, heredada del periodo Edo, enfría las aguas muy ácidas y antibacterianas removiéndolas con tablas de ciprés.",
-        "day_trip": "Ōtaki no Yu, baño al aire libre Sainokawara y Gozanoyu"
-      },
-      "hakone": {
-        "name": "Hakone Onsen",
-        "spring_quality": "Aguas simples, cloruradas y sulfurosas en las 17 zonas termales de Hakone",
-        "highlights": "Escapada termal cerca de Tokio desde el periodo Edo, con 17 comunidades de onsen y oportunidades de bañarse con vistas al monte Fuji.",
-        "day_trip": "Hakone Kowakien Yunessun, Tenzan Tōjikyō y Hakone Yuryō"
-      },
-      "arima": {
-        "name": "Arima Onsen",
-        "spring_quality": "Kinsen: aguas salinas ricas en hierro; Ginsen: aguas carbonatadas y con radón",
-        "highlights": "Este antiguo onsen, favorito de Toyotomi Hideyoshi, ofrece Kinsen rojizo rico en hierro y sal, y Ginsen transparente y carbonatado.",
-        "day_trip": "Baño público Kin no Yu, Gin no Yu y Taikō no Yu"
-      },
-      "kinosaki": {
-        "name": "Kinosaki Onsen",
-        "spring_quality": "Aguas salinas y débilmente radiactivas (neutras e hipotónicas)",
-        "highlights": "Pasea en yukata y sandalias geta junto al río bordeado de sauces. El pase de baños permite recorrer siete baños públicos, como Goshono-yu e Ichino-yu.",
-        "day_trip": "Los siete baños: Goshono-yu, Ichino-yu, Kōno-yu, Mandara-yu, Jizō-yu, Yanagi-yu y Satono-yu"
-      },
-      "yufuin": {
-        "name": "Yufuin Onsen",
-        "spring_quality": "Aguas termales simples y ligeramente alcalinas",
-        "highlights": "Pueblo termal de Kyūshū especialmente popular entre viajeras, con la niebla matinal del lago Kinrin, vistas al monte Yufu, cafés, pasteles B-Speak y cuidados baños privados.",
-        "day_trip": "Yufudake Onsen, baños al aire libre de Musōen y baño mixto Shitanyu junto al lago Kinrin"
-      },
-      "beppu": {
-        "name": "Los ocho onsen de Beppu",
-        "spring_quality": "Aguas salinas, bicarbonatadas y sulfurosas (siete de los diez tipos de aguas termales del mundo)",
-        "highlights": "Beppu, líder de Japón por caudal termal, está envuelto en vapor. Destacan las piscinas Umi Jigoku y Chinoike Jigoku y el singular baño de arena caliente de Takegawara Onsen.",
-        "day_trip": "Baño de arena Takegawara Onsen, pediluvio Umi Jigoku y Hyōtan Onsen"
-      },
-      "gero": {
-        "name": "Gero Onsen",
-        "spring_quality": "Agua simple alcalina (pH 9,18), conocida como baño de belleza",
-        "highlights": "Uno de los tres onsen más célebres de Japón, Gero ofrece aguas sedosas de belleza, paisajes del río Hida y refinada cocina kaiseki con ternera de Hida.",
-        "day_trip": "Shirasagi no Yu, Funsenchi junto al río y Sachi no Yu"
-      },
-      "noboribetsu": {
-        "name": "Noboribetsu Onsen",
-        "spring_quality": "Aguas sulfurosas, salinas y de alumbre, con hasta nueve tipos de agua",
-        "highlights": "Uno de los pueblos termales emblemáticos de Hokkaido, con fumarolas en Jigokudani y hasta nueve tipos de aguas: un museo geológico vivo de los onsen.",
-        "day_trip": "Yumoto Sagiriyu y baños de día del Noboribetsu Grand Hotel"
-      },
-      "kurokawa": {
-        "name": "Kurokawa Onsen",
-        "spring_quality": "Aguas simples ligeramente ácidas y sulfurosas; unas 30 posadas tienen fuentes propias",
-        "highlights": "Pueblo termal apartado en la montaña, con un paisaje armonioso sin carteles intrusivos. El pase de cedro nyūtō tegata permite elegir tres baños al aire libre.",
-        "day_trip": "Con el pase nyūtō tegata, elige tres baños de ryokan, como el baño en cueva de Shinmeikan"
-      },
-      "ginzan": {
-        "name": "Ginzan Onsen",
-        "spring_quality": "Aguas salinas y con sulfuro de hidrógeno (fuentes calientes y ligeramente ácidas)",
-        "highlights": "Viaja al romanticismo de la era Taishō: posadas de madera de varias plantas y tejados de tejas bordean el río Ginzan, entre farolas de gas al atardecer y nieve invernal.",
-        "day_trip": "Shirogane-yu, diseñado por Kengo Kuma, y baños públicos"
-      }
-    },
     "festivals": {
       "nagaoka": {
         "name": "Gran espectáculo de fuegos de Nagaoka",
