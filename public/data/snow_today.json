@@ -1,77 +1,77 @@
 {
-  "updated_at": "2026-12-12 07:02:06",
+  "updated_at": "2026-12-13 07:04:17",
   "snow_king": {
-    "name": "志賀高原",
-    "stat": "24h 新雪 +2cm"
+    "name": "二世谷聯合",
+    "stat": "24h 新雪 +1cm"
   },
   "depth_king": {
     "name": "喜樂樂",
-    "stat": "預估積雪 36cm"
+    "stat": "預估積雪 42cm"
   },
   "sunny_pick": {
-    "name": "星野TOMAMU",
-    "stat": "晴天率 97%"
+    "name": "藏王溫泉",
+    "stat": "晴天率 82%"
   },
   "resorts": {
     "二世谷聯合": {
       "snowfall_cm": 1,
-      "depth_cm": 18,
-      "sunny_pct": 65
+      "depth_cm": 21,
+      "sunny_pct": 12
     },
     "留壽都": {
       "snowfall_cm": 0,
-      "depth_cm": 17,
-      "sunny_pct": 96
+      "depth_cm": 20,
+      "sunny_pct": 27
     },
     "喜樂樂": {
-      "snowfall_cm": 1,
-      "depth_cm": 36,
-      "sunny_pct": 23
+      "snowfall_cm": 0,
+      "depth_cm": 42,
+      "sunny_pct": 2
     },
     "富良野": {
       "snowfall_cm": 1,
-      "depth_cm": 13,
-      "sunny_pct": 51
+      "depth_cm": 11,
+      "sunny_pct": 35
     },
     "星野TOMAMU": {
-      "snowfall_cm": 0,
-      "depth_cm": 35,
-      "sunny_pct": 97
+      "snowfall_cm": 1,
+      "depth_cm": 32,
+      "sunny_pct": 15
     },
     "白馬八方尾根": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 26
+      "sunny_pct": 44
     },
     "野澤溫泉": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 6
+      "sunny_pct": 31
     },
     "志賀高原": {
-      "snowfall_cm": 2,
+      "snowfall_cm": 0,
       "depth_cm": 3,
-      "sunny_pct": 29
+      "sunny_pct": 38
     },
     "苗場滑雪場": {
       "snowfall_cm": 0,
       "depth_cm": 1,
-      "sunny_pct": 22
+      "sunny_pct": 55
     },
     "GALA湯澤": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 7
+      "sunny_pct": 50
     },
     "藏王溫泉": {
       "snowfall_cm": 0,
       "depth_cm": 14,
-      "sunny_pct": 1
+      "sunny_pct": 82
     },
     "富士天神山": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 87
+      "sunny_pct": 70
     }
   }
 }
