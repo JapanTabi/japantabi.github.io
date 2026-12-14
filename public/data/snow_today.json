@@ -1,77 +1,77 @@
 {
-  "updated_at": "2026-12-14 06:58:28",
+  "updated_at": "2026-12-15 06:57:56",
   "snow_king": {
-    "name": "藏王溫泉",
-    "stat": "24h 新雪 +8cm"
+    "name": "喜樂樂",
+    "stat": "24h 新雪 +3cm"
   },
   "depth_king": {
     "name": "喜樂樂",
-    "stat": "預估積雪 45cm"
+    "stat": "預估積雪 53cm"
   },
   "sunny_pick": {
-    "name": "星野TOMAMU",
+    "name": "富良野",
     "stat": "晴天率 98%"
   },
   "resorts": {
     "二世谷聯合": {
-      "snowfall_cm": 1,
-      "depth_cm": 21,
-      "sunny_pct": 95
+      "snowfall_cm": 0,
+      "depth_cm": 23,
+      "sunny_pct": 91
     },
     "留壽都": {
       "snowfall_cm": 0,
-      "depth_cm": 19,
-      "sunny_pct": 93
+      "depth_cm": 22,
+      "sunny_pct": 90
     },
     "喜樂樂": {
-      "snowfall_cm": 4,
-      "depth_cm": 45,
-      "sunny_pct": 84
+      "snowfall_cm": 3,
+      "depth_cm": 53,
+      "sunny_pct": 87
     },
     "富良野": {
-      "snowfall_cm": 1,
-      "depth_cm": 13,
-      "sunny_pct": 75
+      "snowfall_cm": 0,
+      "depth_cm": 12,
+      "sunny_pct": 98
     },
     "星野TOMAMU": {
       "snowfall_cm": 0,
-      "depth_cm": 31,
+      "depth_cm": 30,
       "sunny_pct": 98
     },
     "白馬八方尾根": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 0
+      "sunny_pct": 90
     },
     "野澤溫泉": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 0
+      "sunny_pct": 81
     },
     "志賀高原": {
       "snowfall_cm": 0,
-      "depth_cm": 6,
-      "sunny_pct": 1
+      "depth_cm": 5,
+      "sunny_pct": 88
     },
     "苗場滑雪場": {
       "snowfall_cm": 0,
-      "depth_cm": 2,
-      "sunny_pct": 0
+      "depth_cm": 1,
+      "sunny_pct": 79
     },
     "GALA湯澤": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 0
+      "sunny_pct": 78
     },
     "藏王溫泉": {
-      "snowfall_cm": 8,
-      "depth_cm": 20,
-      "sunny_pct": 0
+      "snowfall_cm": 0,
+      "depth_cm": 17,
+      "sunny_pct": 94
     },
     "富士天神山": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 0
+      "sunny_pct": 74
     }
   }
 }
