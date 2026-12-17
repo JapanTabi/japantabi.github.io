@@ -1,77 +1,77 @@
 {
-  "updated_at": "2026-12-17 06:34:17",
+  "updated_at": "2026-12-18 06:33:52",
   "snow_king": {
-    "name": "富良野",
-    "stat": "24h 新雪 +2cm"
+    "name": "留壽都",
+    "stat": "24h 新雪 +8cm"
   },
   "depth_king": {
     "name": "喜樂樂",
-    "stat": "預估積雪 49cm"
+    "stat": "預估積雪 52cm"
   },
   "sunny_pick": {
-    "name": "富良野",
-    "stat": "晴天率 72%"
+    "name": "富士天神山",
+    "stat": "晴天率 91%"
   },
   "resorts": {
     "二世谷聯合": {
-      "snowfall_cm": 0,
-      "depth_cm": 19,
-      "sunny_pct": 41
+      "snowfall_cm": 1,
+      "depth_cm": 25,
+      "sunny_pct": 9
     },
     "留壽都": {
-      "snowfall_cm": 0,
-      "depth_cm": 19,
-      "sunny_pct": 36
+      "snowfall_cm": 8,
+      "depth_cm": 23,
+      "sunny_pct": 18
     },
     "喜樂樂": {
-      "snowfall_cm": 1,
-      "depth_cm": 49,
-      "sunny_pct": 53
+      "snowfall_cm": 7,
+      "depth_cm": 52,
+      "sunny_pct": 13
     },
     "富良野": {
-      "snowfall_cm": 2,
-      "depth_cm": 9,
-      "sunny_pct": 72
+      "snowfall_cm": 4,
+      "depth_cm": 13,
+      "sunny_pct": 3
     },
     "星野TOMAMU": {
-      "snowfall_cm": 2,
-      "depth_cm": 30,
-      "sunny_pct": 63
+      "snowfall_cm": 3,
+      "depth_cm": 32,
+      "sunny_pct": 27
     },
     "白馬八方尾根": {
       "snowfall_cm": 0,
-      "depth_cm": 0,
-      "sunny_pct": 1
+      "depth_cm": 1,
+      "sunny_pct": 48
     },
     "野澤溫泉": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 0
+      "sunny_pct": 71
     },
     "志賀高原": {
       "snowfall_cm": 0,
-      "depth_cm": 4,
+      "depth_cm": 3,
       "sunny_pct": 0
     },
     "苗場滑雪場": {
       "snowfall_cm": 0,
       "depth_cm": 1,
-      "sunny_pct": 1
+      "sunny_pct": 70
     },
     "GALA湯澤": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 0
+      "sunny_pct": 52
     },
     "藏王溫泉": {
-      "snowfall_cm": 0,
-      "depth_cm": 14,
-      "sunny_pct": 0
+      "snowfall_cm": 3,
+      "depth_cm": 7,
+      "sunny_pct": 19
     },
     "富士天神山": {
       "snowfall_cm": 0,
       "depth_cm": 0,
-      "sunny_pct": 1
+      "sunny_pct": 91
     }
   }
 }
